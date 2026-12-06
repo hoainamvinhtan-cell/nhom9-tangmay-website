@@ -1,0 +1,41 @@
+NGUỒN: Chương 9.pdf
+Tài liệu trình chiếu Nhập môn ngành – Chương 9, Khoa CNTT – LHU.
+
+[Trang 1]
+NHẬP MÔN NGÀNH · CHƯƠNG 9 Tổng kết hành trình & Đồán cuối kỳ Biết vềngành & Kếhoạch phát triển cá nhân 4 năm Khoa Công nghệthông tin – Trường Đại học Lạc Hồng
+
+[Trang 2]
+PHẦN 1 Nội dung cần nắm Lý thuyết Chương 9: hành trình học phần, PLP - Personalized Learning Plan, thuyết trình Nhập môn ngành · Chương 9
+
+[Trang 3]
+TỔNG QUAN Hành trình 4 chặng của học phần 01 Hiểu ngành Chương 1–2 02 Hiểu nghề Chương 3 03 Học cách học Chương 4 04 Làm chủAI Chương 5–8 Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 4]
+ĐẦU RA CHƯƠNG 9 Hai sản phẩm cốt lõi CÁ NHÂN Kếhoạch phát triển cá nhân 4 năm (PLP) Mỗi sinh viên xây dựng một bản PLP của riêng mình. NHÓM Đồán nhóm cuối kỳ Cảnhóm cùng thực hiện, nộp hồsơ và thuyết trình. Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 5]
+PLP · NGUYÊN TẮC ĐẶT MỤC TIÊU Mục tiêu phải đạt 3 điều kiện Cụthể Đo được Có thời hạn VÍ DỤ1 Điểm trung bình tích lũy từ7.0 trởlên VÍ DỤ2 Đạt chuẩn TOEIC 400+ trước học kỳ6 Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 6]
+PLP · CẤU TRÚC Khung PLP 4 năm Năm Học tập Kỹnăng & chứng chỉ Hoạt động & dựán Gắn với chuẩn đầu ra (PLO) Năm 1 Học chắc nền tảng Ngoại ngữ … … Năm 2 … … … … Năm 3 … … … … Năm 4 … … … … Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 7]
+PLP · CHỨNG CHỈ& QUẢN LÝ Chứng chỉvà cách theo dõi PLP Chứng chỉcông nghệ Cisco, AWS, Oracle… giúp chứng minh năng lực, nhưng không thay thếdựán thực tế. Năm nhất: ưu tiên học chắc nền tảng và ngoại ngữ. Quản lý PLP mỗi học kỳ Kiểm tra →Đối chiếu →Điều chỉnh Thực hiện cuối mỗi học kỳ, dưới sựtư vấn của cố vấn học tập. Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 8]
+KỸNĂNG THUYẾT TRÌNH Cấu trúc bài thuyết trình đồán (10–15 phút) 1 phút Mởđầu Tên đềtài, thành viên, vấn đềcần giải quyết 3–4 phút Giải pháp Ý tưởng, công nghệ, cách ứng dụng AI 3–5 phút Demo sản phẩm Chạy trực tiếp hoặc video demo 2 phút Kết quả& bài học Mức độhoàn thành, hạn chế, hướng phát triển 1 phút Phân công & kết luận Vai trò thành viên và thông điệp chốt Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 9]
+PHẢN BIỆN HỌC THUẬT Nguyên tắc trảlời phản biện 1 Lắng nghe kỹ Nghe hết câu hỏi trước khi trảlời. 2 Trảlời trực diện Đi thẳng vào điều được hỏi. 3 Trung thực Gặp câu hỏi quá sức: thẳng thắn nhận chưa biết. 4 Cảnhóm nắm vững Mọi thành viên đều hiểu toàn bộđồán. Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 10]
+PHẦN 2 Nội dung cần làm cho đồán cuối kỳ Định hướng đềtài · Tiêu chí đánh giá · Hồsơ cần nộp Nhập môn ngành · Chương 9
+
+[Trang 11]
+ĐỊNH HƯỚNG ĐỀTÀI Chọn 1 trong 3 hướng đềtài 01 Ứng dụng AI tạo sinh 02 Nghiên cứu chuyên đề CNTT 03 Xây dựng giải pháp phần mềm nhỏ Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 12]
+Tiêu chí đánh giá đồán (40% điểm học phần) Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng
+
+[Trang 13]
+HỒSƠ ĐỒÁN NHÓM 4 thành phần cần nộp 1. Báo cáo đồán (PDF) Theo mẫu của Khoa; phụlục bắt buộc có Khai báo sửdụng AI và Nhật ký prompt. 2. Slide thuyết trình PPTX/PDF hoặc đường link bài trình bày. 3. PLP 4 năm Bản hoàn chỉnh của từng thành viên trong nhóm. 4. Sản phẩm / Minh chứng Link site hồsơ điện tử Link sile mã nguồn GitHub hoặc video demo sản phẩm hoặc sản phẩm Nhập môn ngành · Chương 9 · Khoa CNTT – Đại học Lạc Hồng

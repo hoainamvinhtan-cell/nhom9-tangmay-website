@@ -1,0 +1,28 @@
+{
+  "name": "Kho tri thức Trợ lý AI Nhóm 9 – Tầng Mây",
+  "documents": [
+    {
+      "file": "sources/Noi-dung-website-Nhom-9-Tang-May.txt",
+      "type": "website",
+      "content": "Nội dung website hiện hành, 9 chương tương tác, câu hỏi/đáp án, PLP 5 thành viên và Tầng Mây Social; phần điều hướng và trang phân công đã cập nhật."
+    },
+    {
+      "file": "sources/Giao-trinh-nhap-mon-nganh.txt",
+      "type": "docx-extracted",
+      "original": "originals/Giao-trinh-nhap-mon-nganh.docx",
+      "pages": 77
+    },
+    {
+      "file": "sources/Chuong-9.pdf.txt",
+      "type": "pdf-extracted",
+      "original": "originals/Chương 9.pdf",
+      "pages": 13
+    },
+    {
+      "file": "knowledge-base.json",
+      "type": "RAG index",
+      "chunks": 140
+    }
+  ],
+  "note": "RAG truy xuất đoạn liên quan từ website hiện hành, toàn bộ giáo trình DOCX và PDF Chương 9; không phải fine-tuning/huấn luyện lại mô hình."
+}

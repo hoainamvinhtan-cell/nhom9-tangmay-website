@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Hồ sơ đồ án cuối kỳ Nhập môn Công nghệ Thông tin - Nhóm 9 Tầng Mây">
+<title>Nhóm 9 | Tầng Mây</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="site-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#home" data-page="home"><span class="brand-mark">☁</span><span><b>NHÓM 9</b><small>꧁Tầng Mây꧂</small></span></a>
+    <div class="side-label">HỒ SƠ ĐỒ ÁN</div>
+    <nav id="navigation">
+      <button class="nav-link active" data-page="home"><span>⌂</span> Tổng quan</button>
+      <button class="nav-link" data-page="foundation"><span>▤</span> Nội dung học phần</button>
+      <button class="nav-link" data-page="career"><span>⌘</span> Bản đồ nghề nghiệp</button>
+      <button class="nav-link" data-page="study"><span>✦</span> Kỹ năng học đại học</button>
+      <button class="nav-link" data-page="genai"><span>✳</span> Cách dùng GenAI</button>
+      <button class="nav-link" data-page="assistant"><span>AI</span> Trợ lý AI</button>
+      <button class="nav-link" data-page="plp"><span>◷</span> Lộ trình PLP 4 năm</button>
+      <button class="nav-link" data-page="product"><span>▣</span> Sản phẩm nhóm</button>
+      <button class="nav-link" data-page="social"><span>◎</span> Mạng xã hội</button>
+      <button class="nav-link" data-page="evidence"><span>☷</span> Phân công nhóm</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="online-dot"></div><span>Hồ sơ học tập · 2026</span></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle">☰</button><div class="crumb">KHOA CNTT <span>/</span> NHẬP MÔN NGÀNH</div><div class="top-tag">ĐỒ ÁN CUỐI KỲ</div></header>
+    <div class="content">
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <div class="hero-copy"><div class="eyebrow"><i></i> HỒ SƠ HỌC TẬP & ĐỒ ÁN NHÓM</div>
+            <h1>Chào mừng đến<br><em>Nhóm 9 – Tầng Mây</em></h1>
+            <p>Hồ sơ học tập, lộ trình cá nhân và sản phẩm của Nhóm 9.</p>
+            <button class="primary-btn" data-go="foundation">Khám phá hồ sơ <b>↗</b></button>
+          </div>
+          <div class="hero-art"><div class="orb orb1"></div><div class="orb orb2"></div><div class="cloud-card"><span>☁</span><b>TẦNG MÂY</b><small>LEARN · BUILD · SHARE</small></div><div class="float-note note-a">01 / Học tập</div><div class="float-note note-b">02 / Sáng tạo</div></div>
+        </div>
+        <div class="stats">
+          <button type="button" class="stat stat-link" data-go="evidence" aria-label="Xem vai trò và trách nhiệm của nhóm"><small>PHÂN CÔNG</small><strong>05</strong><span>Vai trò nhóm　↗</span></button>
+          <button type="button" class="stat stat-link" data-go="foundation" aria-label="Xem nội dung 9 chương học phần"><small>CHƯƠNG HỌC</small><strong>09</strong><span>Nội dung học phần　↗</span></button>
+          <button type="button" class="stat stat-link" data-go="plp" aria-label="Xem kế hoạch học tập 4 năm"><small>KẾ HOẠCH</small><strong>04</strong><span>Năm đại học　↗</span></button>
+          <button type="button" class="stat stat-link" data-go="product" aria-label="Xem sản phẩm mạng xã hội mini"><small>SẢN PHẨM</small><strong>01</strong><span>Ứng dụng mạng xã hội mini　↗</span></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-foundation">
+        <div class="page-intro"><div class="eyebrow">01 / KIẾN THỨC NỀN</div><h1>Nội dung học phần</h1><p>Nội dung 9 chương của học phần Nhập môn Công nghệ Thông tin (111106).</p></div>
+        <div id="chapterIndexContent">
+        <div class="chapter-guide"><p>Chọn một chương để mở trang học riêng, gồm kiến thức trọng tâm, liên hệ thực tế, bài thực hành và câu hỏi tự ôn có đáp án.</p></div>
+        <div class="chapter-list" id="chapterDetails"></div>
+        <div class="callout"><b>Chuẩn đầu ra học phần (CLO) – theo Giáo trình Nhập môn CNTT, Khoa CNTT – LHU</b><p>Học phần 111106 có bốn chuẩn đầu ra. Nội dung CLO giữ theo giáo trình; các biểu hiện và minh chứng dưới đây được diễn giải chi tiết để sinh viên hiểu cách rèn luyện và tự đánh giá.</p></div>
+<div class="clo-grid">
+<article class="clo-card"><span>CLO1 · CHƯƠNG 1–4</span><h3>Thu thập và tổng hợp thông tin</h3><p>Thu thập, tổng hợp được thông tin về Khoa CNTT – LHU, chương trình đào tạo chuẩn ABET, ngành nghề và các kỹ năng cần có khi học đại học.</p><b>Biểu hiện cần đạt</b><ul><li>Tra cứu thông tin từ website, giáo trình, LMS và kênh chính thức của Trường/Khoa.</li><li>Phân biệt thông tin về Trường, Khoa, ngành và chương trình; ghi nguồn, thời điểm.</li><li>Giải thích ABET kiểm định chương trình; phân biệt PEO, PLO, PI và CLO theo giáo trình.</li><li>So sánh các hướng nghề, nhận diện kỹ năng nền tảng và xây dựng định hướng cá nhân.</li></ul><b>Minh chứng đánh giá</b><p>Bài tập Chương 1–4; hồ sơ tìm hiểu Khoa/ngành; bảng so sánh nghề; hồ sơ định hướng nghề nghiệp.</p></article>
+<article class="clo-card"><span>CLO2 · CHƯƠNG 5–8</span><h3>Ứng dụng GenAI và công cụ số</h3><p>Áp dụng hiệu quả trí tuệ nhân tạo tạo sinh (ChatGPT, Google Gemini) và công cụ số vào học tập, tra cứu, đọc hiểu, lập trình và giải quyết bài toán kỹ thuật.</p><b>Biểu hiện cần đạt</b><ul><li>Chọn công cụ phù hợp: hỏi đáp, tìm kiếm, đọc tài liệu, dịch thuật, tạo học liệu hoặc hỗ trợ lập trình.</li><li>Viết prompt rõ vai trò, bối cảnh, nhiệm vụ, ràng buộc và định dạng đầu ra.</li><li>Dùng AI tóm tắt, trích xuất thuật ngữ, tạo câu hỏi/flashcard, phân tích lỗi và gợi ý kiểm thử.</li><li>Đối chiếu kết quả AI với tài liệu gốc, nguồn đáng tin cậy và kết quả chạy thử.</li><li>Không nhập mật khẩu, API key, dữ liệu nhạy cảm hoặc mã nguồn nội bộ chưa được phép.</li></ul><b>Minh chứng đánh giá</b><p>Bài tập Chương 5–8; học liệu đã kiểm tra; bài thực hành lập trình có kiểm thử; thư viện prompt cá nhân khi được yêu cầu.</p></article>
+<article class="clo-card"><span>CLO3 · CHƯƠNG 7, 9</span><h3>Viết báo cáo và trình bày học thuật</h3><p>Soạn thảo, viết báo cáo học thuật, biên tập văn bản kỹ thuật và trình bày sản phẩm đồ án đúng quy chuẩn định dạng và liêm chính học thuật.</p><b>Biểu hiện cần đạt</b><ul><li>Xây dựng báo cáo có đặt vấn đề, mục tiêu, tổng quan, phân tích/thiết kế, triển khai, kiểm thử, đánh giá và kết luận.</li><li>Biên tập văn bản rõ ràng; dùng thuật ngữ nhất quán; chú thích hình, bảng và nguồn.</li><li>Kiểm tra tác giả, ngày, đường dẫn và độ tin cậy của tài liệu tham khảo.</li><li>Trình bày sản phẩm bằng báo cáo, slide và demo; nêu đúng kết quả, hạn chế.</li><li>Khai báo AI trung thực và chịu trách nhiệm về nội dung cuối cùng.</li></ul><b>Minh chứng đánh giá</b><p>Báo cáo đồ án cuối kỳ; slide; tài liệu kỹ thuật; phần trình bày và phản biện.</p></article>
+<article class="clo-card"><span>CLO4 · CHƯƠNG 4–6, 9</span><h3>Tổ chức công việc và cộng tác nhóm</h3><p>Vận dụng kỹ năng tổ chức công việc cá nhân, lập kế hoạch học tập 4 năm và cộng tác làm việc nhóm linh hoạt theo mục tiêu đề ra.</p><b>Biểu hiện cần đạt</b><ul><li>Chuyển mục tiêu thành đầu việc, thời hạn và kết quả cần đạt.</li><li>Quản lý lịch học, thời gian tự học, tài liệu và nguồn lực cá nhân.</li><li>Xây dựng PLP 4 năm theo học tập; kỹ năng/chứng chỉ; hoạt động/dự án; liên hệ PLO.</li><li>Thống nhất vai trò, phạm vi, cách trao đổi và tích hợp sản phẩm nhóm.</li><li>Ghi nhận đóng góp đúng thực tế, hỗ trợ đồng đội và điều chỉnh khi có thay đổi.</li></ul><b>Minh chứng đánh giá</b><p>PLP cá nhân 4 năm; kế hoạch học tập; báo cáo nhóm; phân công và nhật ký đóng góp thực tế.</p></article></div>
+<div class="mapping-panel"><h3>Liên hệ CLO – PI – PLO theo giáo trình LHU</h3><div class="mapping-row"><b>CLO1</b><span>PI 2.1 → PLO2</span><small>Bài tập Chương 1–4, hồ sơ nghề nghiệp.</small></div><div class="mapping-row"><b>CLO2</b><span>PI 2.1 → PLO2</span><small>Bài tập Chương 5–8, thư viện prompt và thực hành công cụ.</small></div><div class="mapping-row"><b>CLO3</b><span>PI 3.1 → PLO3</span><small>Báo cáo đồ án và trình bày học thuật.</small></div><div class="mapping-row"><b>CLO4</b><span>PI 5.1 → PLO5</span><small>Kế hoạch 4 năm và đồ án nhóm.</small></div><p class="muted-note">Đây là liên hệ CLO–PI–PLO được nêu trong giáo trình học phần; đánh giá chính thức thực hiện theo đề cương và rubric giảng viên áp dụng.</p></div>
+        </div>
+        <div id="chapterSubpage" class="chapter-subpage" hidden></div>
+      </section>
+
+      <section class="page" id="page-career"><div class="page-intro"><div class="eyebrow">02 / ĐỊNH HƯỚNG</div><h1>Bản đồ nghề nghiệp CNTT</h1><p>Hệ thống hóa các lĩnh vực và vị trí được giới thiệu trong giáo trình Nhập môn CNTT của Khoa CNTT – LHU. Sinh viên năm nhất nên trải nghiệm nhiều hướng trước khi chọn chuyên sâu.</p></div>
+<div class="career-roadmap"><div><b>1 · Khám phá</b><p>Đọc mô tả nghề, thử bài tập nhỏ, trao đổi với giảng viên và cựu sinh viên.</p></div><div><b>2 · Xây nền</b><p>Lập trình, toán, tiếng Anh, cơ sở dữ liệu, mạng và kỹ năng nhóm.</p></div><div><b>3 · Trải nghiệm</b><p>Làm dự án, tham gia câu lạc bộ, cuộc thi hoặc thực tập.</p></div><div><b>4 · Chuyên sâu</b><p>Hoàn thiện dự án, portfolio, kỹ năng phỏng vấn và tự học.</p></div></div>
+<div class="career-grid">
+<article><div class="career-icon">⌘</div><h3>A. Phát triển phần mềm</h3><p>Xây dựng ứng dụng web, di động và phần mềm doanh nghiệp qua các bước phân tích yêu cầu, thiết kế, lập trình, kiểm thử, triển khai, bảo trì.</p><b>Vị trí</b><ul><li>Front-end: giao diện, tương tác, responsive và khả năng truy cập.</li><li>Back-end: API, nghiệp vụ, xác thực, dữ liệu và tích hợp.</li><li>Full-stack: phối hợp cả frontend và backend.</li><li>Software Engineer/Architect: thiết kế giải pháp và cấu trúc hệ thống.</li><li>Tester/QA: lập test case, tìm lỗi, đánh giá chất lượng.</li><li>Business Analyst, Bridge Engineer, Project Manager: phân tích yêu cầu, kết nối và điều phối dự án.</li></ul><small>Nền tảng: lập trình, cấu trúc dữ liệu & giải thuật, cơ sở dữ liệu, kỹ nghệ phần mềm, Git, kiểm thử.</small></article>
+<article><div class="career-icon">▦</div><h3>B. Dữ liệu & trí tuệ nhân tạo</h3><p>Thu thập, làm sạch, phân tích dữ liệu; xây dựng mô hình dự đoán hoặc ứng dụng AI hỗ trợ quyết định và tự động hóa.</p><b>Vị trí</b><ul><li>Data Analyst: truy vấn, phân tích và trực quan hóa.</li><li>Data Engineer: xây dựng luồng thu thập và xử lý dữ liệu.</li><li>AI/ML Engineer: phát triển, đánh giá và tích hợp mô hình.</li><li>AI Application Developer: tích hợp mô hình ngôn ngữ và API vào sản phẩm.</li></ul><small>Nền tảng: Python, SQL, xác suất thống kê, đại số tuyến tính, thuật toán và đánh giá mô hình.</small></article>
+<article><div class="career-icon">⌁</div><h3>C. Mạng, hệ thống & Cloud</h3><p>Thiết kế, triển khai và giám sát hạ tầng mạng, máy chủ, dịch vụ đám mây và hệ thống vận hành.</p><b>Vị trí</b><ul><li>Network Engineer/Administrator: cấu hình và xử lý sự cố mạng.</li><li>System Administrator: quản trị máy chủ, hệ điều hành và tài khoản.</li><li>Cloud Engineer: triển khai tài nguyên và giám sát cloud.</li><li>DevOps/SRE: tự động hóa build, test, deploy và giám sát.</li><li>Technical Support: hỗ trợ người dùng và khắc phục sự cố.</li></ul><small>Nền tảng: mạng, Linux/Windows Server, ảo hóa, cloud, scripting, container và CI/CD.</small></article>
+<article><div class="career-icon">◈</div><h3>D. An toàn thông tin</h3><p>Bảo vệ ứng dụng, thiết bị, hạ tầng và dữ liệu trước các mối đe dọa; giảm thiểu rủi ro và hỗ trợ ứng phó sự cố.</p><b>Vị trí</b><ul><li>Security Analyst: theo dõi cảnh báo và phân tích sự kiện.</li><li>Application Security: rà soát rủi ro thiết kế và mã nguồn.</li><li>Security Engineer: triển khai công cụ và biện pháp bảo vệ.</li><li>Incident Response: hỗ trợ điều tra và khắc phục sự cố.</li></ul><small>Nền tảng: mạng, hệ điều hành, lập trình, mật mã căn bản, quản lý rủi ro và đạo đức.</small></article>
+<article><div class="career-icon">▤</div><h3>E. Hệ thống thông tin & phân tích</h3><p>Kết nối mục tiêu tổ chức với giải pháp công nghệ; phân tích quy trình, dữ liệu và yêu cầu người dùng.</p><b>Vị trí</b><ul><li>Business Analyst: thu thập và đặc tả yêu cầu.</li><li>System Analyst: mô hình hóa hệ thống, luồng dữ liệu và tích hợp.</li><li>Database Administrator: quản trị, sao lưu và tối ưu dữ liệu.</li><li>IT Consultant: tư vấn lựa chọn và triển khai giải pháp.</li></ul><small>Nền tảng: phân tích quy trình, SQL, mô hình hóa, giao tiếp và viết tài liệu.</small></article>
+<article><div class="career-icon">✧</div><h3>F. Đa phương tiện, UI/UX & sản phẩm</h3><p>Thiết kế trải nghiệm, giao diện, nội dung số và sản phẩm tương tác; phối hợp với nhóm kỹ thuật để hiện thực hóa.</p><b>Vị trí</b><ul><li>UI Designer: thiết kế thành phần giao diện.</li><li>UX Designer/Researcher: nghiên cứu nhu cầu và kiểm thử khả dụng.</li><li>Multimedia Designer: đồ họa, video và nội dung đa phương tiện.</li><li>Product Owner/Specialist: ưu tiên tính năng và phản hồi người dùng.</li></ul><small>Nền tảng: nguyên tắc thiết kế, công cụ tạo mẫu, HTML/CSS, nghiên cứu người dùng và trình bày.</small></article></div>
+<div class="two-cards"><article class="info-card"><h3>Năng lực chung</h3><ul><li>Nền tảng lập trình, tư duy thuật toán và giải quyết vấn đề.</li><li>Đọc tài liệu tiếng Anh và tự học công nghệ mới.</li><li>Giao tiếp, viết tài liệu, làm việc nhóm và quản lý thời gian.</li><li>Đạo đức nghề nghiệp, bảo vệ dữ liệu, bản quyền và an toàn thông tin.</li><li>Dùng AI hỗ trợ nhưng không thay thế phán đoán kỹ thuật.</li></ul></article><article class="info-card"><h3>Cách chọn hướng nghề</h3><ol><li>Đọc nhiệm vụ thực tế của vị trí, không chỉ nhìn tên nghề.</li><li>Chọn một kỹ năng nền để thử trong 2–4 tuần.</li><li>Làm sản phẩm nhỏ có thể trình diễn và nhận góp ý.</li><li>So sánh hứng thú, khả năng và yêu cầu tuyển dụng.</li><li>Cập nhật PLP mỗi học kỳ; không cần chốt nghề ngay năm nhất.</li></ol></article></div></section>
+<section class="page" id="page-study"><div class="page-intro"><div class="eyebrow">03 / PHƯƠNG PHÁP</div><h1>Kỹ năng học đại học</h1><p>Học đại học đòi hỏi tự chủ, chủ động tìm tài liệu, thực hành thường xuyên và chịu trách nhiệm với kết quả. Nội dung theo Chương 4 giáo trình LHU.</p></div><div class="study-columns"><div class="study-panel"><h3>1. Khác biệt giữa phổ thông và đại học</h3><ol class="steps"><li><b>Tự quản lý</b><span>Theo dõi đề cương, lịch học, điều kiện tiên quyết, hạn nộp và kết quả học tập.</span></li><li><b>Tăng tự học</b><span>Đọc trước giáo trình, làm bài tập, luyện lập trình và chuẩn bị câu hỏi.</span></li><li><b>Nhiều nguồn học liệu</b><span>Kết hợp giáo trình, LMS, tài liệu chính thức, bài báo và tài liệu tiếng Anh.</span></li><li><b>Tự xây dựng lịch</b><span>Sắp xếp thời khóa biểu, tự học, ôn tập, làm dự án và nghỉ ngơi.</span></li></ol></div><div class="study-panel"><h3>2. Chu trình học sâu</h3><ol class="steps"><li><b>Trước buổi học</b><span>Đọc mục tiêu, tiêu đề, thuật ngữ và ví dụ; ghi câu hỏi.</span></li><li><b>Trong buổi học</b><span>Ghi ý chính, điều kiện áp dụng, ví dụ và điểm chưa hiểu.</span></li><li><b>Thực hành</b><span>Tự gõ mã, chạy ví dụ, thay đổi đầu vào và quan sát kết quả.</span></li><li><b>Ôn chủ động</b><span>Đóng tài liệu và tự giải thích; làm bài không nhìn lời giải.</span></li><li><b>Ôn cách quãng</b><span>Ôn lại theo khoảng thời gian, dùng câu hỏi và flashcard.</span></li></ol></div></div><div class="career-grid">
+<article><h3>3. Quản lý thời gian và mục tiêu</h3><ul><li>Lập lịch tuần, cố định giờ học, tự học, nghỉ ngơi và hoạt động cá nhân.</li><li>Chia bài lớn thành đầu việc nhỏ; dự trù thời gian sửa lỗi và kiểm tra.</li><li>Đặt mục tiêu SMART: cụ thể, đo được, khả thi, liên quan và có thời hạn.</li><li>Cuối tuần xem việc hoàn thành, việc trễ, nguyên nhân và điều chỉnh.</li></ul></article>
+<article><h3>4. Đọc tài liệu và ghi chép</h3><ul><li>Xem mục lục, tiêu đề, hình, bảng và tóm tắt trước khi đọc chi tiết.</li><li>Đánh dấu khái niệm, định nghĩa, điều kiện, ví dụ và điểm chưa rõ.</li><li>Ghi chú bằng lời của mình; phân biệt trích dẫn và diễn giải.</li><li>Lập bảng thuật ngữ Anh–Việt, giữ nguyên tên API/hàm/ký hiệu.</li></ul></article>
+<article><h3>5. Tư duy giải quyết vấn đề và lập trình</h3><ul><li>Xác định đầu vào, đầu ra, ràng buộc và trường hợp biên.</li><li>Phân rã bài toán; viết giả mã hoặc sơ đồ trước khi code.</li><li>Đặt tên rõ nghĩa, hàm có nhiệm vụ cụ thể, định dạng nhất quán.</li><li>Chạy nhiều bộ dữ liệu; đọc lỗi và tìm nguyên nhân.</li><li>Không dùng mã không hiểu; kiểm tra giấy phép và bảo mật.</li></ul></article>
+<article><h3>6. Giao tiếp học thuật qua email</h3><ul><li>Dùng email sinh viên @lhu.edu.vn để liên hệ chính thức.</li><li>Tiêu đề nêu mã học phần/lớp và mục đích.</li><li>Mở đầu lịch sự; giới thiệu họ tên/lớp khi cần.</li><li>Mô tả vấn đề, yêu cầu/đề xuất rõ và đính kèm minh chứng.</li><li>Kết thư cảm ơn, chữ ký gồm họ tên, MSSV, lớp, Khoa CNTT.</li></ul></article>
+<article><h3>7. Làm việc nhóm</h3><ul><li>Thống nhất mục tiêu, phạm vi, vai trò, đầu ra và quy tắc trao đổi.</li><li>Chia nhiệm vụ cân bằng; mỗi người hiểu phần việc và bức tranh chung.</li><li>Dùng Git quản lý phiên bản; commit rõ; review trước khi tích hợp.</li><li>Báo sớm khó khăn; góp ý vào sản phẩm, không công kích cá nhân.</li><li>Ghi nhận đóng góp đúng thực tế, không nhận công của người khác.</li></ul></article>
+<article><h3>8. Đạo đức và tác phong chuyên nghiệp</h3><ul><li>Trung thực trong kiểm tra, báo cáo và khai báo hỗ trợ AI.</li><li>Tôn trọng bản quyền, giấy phép MIT/Apache/GPL và điều kiện sử dụng.</li><li>Bảo vệ dữ liệu cá nhân, tài khoản, mã nguồn và thông tin nội bộ.</li><li>Không tuyên bố tính năng chưa kiểm thử là đã hoàn thành.</li><li>Tiếp nhận phản hồi, học từ lỗi và học tập suốt đời.</li></ul></article></div>
+<div class="two-cards"><article class="info-card"><h3>Các kênh học tập tại LHU</h3><p><b>Email sinh viên:</b> liên hệ chính thức.</p><p><b>learn.lhu.edu.vn:</b> bài giảng, tài liệu, nộp bài, quiz và diễn đàn.</p><p><b>Cổng thông tin sinh viên:</b> đăng ký học phần, thời khóa biểu, điểm và học phí.</p><p><b>Cố vấn học tập:</b> tư vấn lộ trình và khó khăn học vụ.</p><p><b>Văn phòng Khoa:</b> thủ tục và thông báo của Khoa.</p></article><article class="info-card"><h3>Tự đánh giá cuối tuần</h3><ol><li>Tôi đã học được khái niệm/kỹ năng nào?</li><li>Tôi tự làm được bài tập/chức năng gì?</li><li>Phần nào chưa hiểu, cần hỏi ai hoặc tìm tài liệu nào?</li><li>Thời gian học đã hợp lý chưa?</li><li>Ba việc ưu tiên tuần tới là gì?</li></ol></article></div></section>
+<section class="page" id="page-genai"><div class="page-intro"><div class="eyebrow">04 / CÔNG CỤ SỐ</div><h1>Cách dùng GenAI</h1><p>GenAI hỗ trợ học tập và sáng tạo; sinh viên phải hiểu, kiểm chứng, chỉnh sửa và chịu trách nhiệm. Nội dung theo Chương 5–8 giáo trình LHU.</p></div><div class="genai-banner"><div><span class="pill">BA NGUYÊN TẮC</span><h2>AI hỗ trợ · Người học chịu trách nhiệm · Luôn kiểm chứng</h2><p>Minh bạch công cụ và mục đích; không sao chép mù quáng; tuân thủ quy định liêm chính học thuật.</p></div><div class="big-spark">✳</div></div><div class="career-grid">
+<article><h3>1. GenAI và LLM</h3><p>AI tạo sinh có thể tạo văn bản, mã nguồn, hình ảnh, âm thanh và nội dung đa phương tiện. Mô hình ngôn ngữ lớn tạo ngôn ngữ dựa trên ngữ cảnh; câu trả lời trôi chảy không đảm bảo chính xác.</p><ul><li>Ứng dụng: giải thích, ví dụ, tóm tắt, dịch, tạo câu hỏi và hỗ trợ code.</li><li>Rủi ro: sai dữ kiện, bịa nguồn, bỏ sót điều kiện hoặc lỗi thời.</li><li>Người học phải kiểm tra bằng nguồn gốc.</li></ul></article>
+<article><h3>2. Chọn công cụ theo nhiệm vụ</h3><ul><li>ChatGPT, Claude, Gemini, Copilot: hỏi đáp, giải thích, viết nháp, phân tích, code.</li><li>NotebookLM: hỏi đáp/tổng hợp dựa trên tài liệu được cung cấp.</li><li>Perplexity: khám phá nguồn web; cần mở và đánh giá từng nguồn.</li><li>GitHub Copilot và công cụ AI trong IDE: gợi ý mã, giải thích và gỡ lỗi.</li></ul><p>Giao diện, tính năng, điều khoản và chính sách dữ liệu thay đổi; kiểm tra trang chính thức.</p></article>
+<article><h3>3. An toàn tài khoản và dữ liệu</h3><ul><li>Dùng mật khẩu mạnh, riêng; bật xác thực nhiều yếu tố.</li><li>Không chia sẻ tài khoản, mã xác thực, mật khẩu hay API key.</li><li>Không nhập dữ liệu cá nhân nhạy cảm, dữ liệu khách hàng, mã nguồn nội bộ.</li><li>Ẩn danh dữ liệu và tuân thủ chính sách của Trường/nhà cung cấp.</li><li>Với API, lưu khóa ở backend/biến môi trường, không nhúng vào frontend.</li></ul></article>
+<article><h3>4. Prompt căn bản – 5 phần</h3><ol><li><b>Vai trò:</b> AI hỗ trợ ở vai trò nào?</li><li><b>Bối cảnh:</b> môn học, trình độ, vấn đề và dữ liệu.</li><li><b>Nhiệm vụ:</b> yêu cầu cụ thể.</li><li><b>Ràng buộc:</b> phạm vi, độ dài, ngôn ngữ, điều không được làm.</li><li><b>Định dạng:</b> bảng, dàn ý, đoạn văn hay mã nguồn.</li></ol></article>
+<article><h3>5. Đọc, tóm tắt và ghi nhớ</h3><ul><li>Tóm tắt 3 ý, khoảng 50 từ, theo luận điểm–dẫn chứng–kết luận hoặc bản chi tiết.</li><li>Trích xuất thuật ngữ Anh–Việt, định nghĩa và ví dụ.</li><li>Tạo đề cương, sơ đồ khái niệm, câu hỏi và flashcard.</li><li>Đối chiếu định nghĩa, số liệu và ngoại lệ với tài liệu gốc.</li><li>Tự trả lời trước khi xem đáp án; ôn tập cách quãng.</li></ul></article>
+<article><h3>6. Dịch thuật và biên tập</h3><ul><li>Cung cấp chủ đề, người đọc và đoạn gốc.</li><li>Giữ nguyên tên hàm, API, ký hiệu và đơn vị.</li><li>Lập bảng thuật ngữ để nhất quán.</li><li>Yêu cầu sửa câu nhưng không đổi nghĩa chuyên môn.</li><li>Đối chiếu nguyên bản, kiểm tra số liệu và câu phủ định.</li></ul></article>
+<article><h3>7. Kiểm chứng và ảo giác AI</h3><ol><li>Tách câu trả lời thành các tuyên bố cần kiểm tra.</li><li>Truy nguồn: website chính thức, tài liệu kỹ thuật, bài báo.</li><li>Kiểm tra tác giả, ngày, đơn vị xuất bản và ngữ cảnh.</li><li>Đối chiếu nguồn độc lập khi thông tin quan trọng.</li><li>Với mã: chạy thử, kiểm tra test case và bảo mật.</li></ol><p>Không dùng DOI, số liệu hoặc trích dẫn AI nêu nếu chưa xác minh.</p></article>
+<article><h3>8. AI hỗ trợ lập trình</h3><ul><li>Cung cấp mã tối thiểu, lỗi, ngôn ngữ, môi trường và bước tái hiện.</li><li>Yêu cầu phân tích nguyên nhân trước khi sửa.</li><li>Đọc diff, giải thích thay đổi, chỉ chấp nhận mã mình hiểu.</li><li>Test dữ liệu thường, biên, rỗng, sai định dạng và ngoại lệ.</li><li>Kiểm tra kết quả trước/sau, bảo mật và giấy phép.</li></ul></article></div>
+<div class="prompt-box"><div class="prompt-top"><b>Prompt mẫu học tập</b><button id="copyPrompt" class="copy-btn">Sao chép</button></div><pre id="promptText">Bạn là trợ giảng học phần Nhập môn Công nghệ Thông tin dành cho sinh viên năm nhất LHU. Bối cảnh: [môn học, kiến thức hiện có và tài liệu được phép dùng]. Nhiệm vụ: [yêu cầu cụ thể]. Hãy giải thích từng bước, dùng ví dụ dễ hiểu và nêu giả định. Ràng buộc: không tự tạo nguồn, số liệu hoặc API; nếu thiếu thông tin hãy nói rõ. Đầu ra: (1) khái niệm, (2) ví dụ, (3) lỗi thường gặp, (4) câu hỏi tự kiểm tra, (5) cách tôi tự xác minh.</pre></div>
+<div class="two-cards"><article class="info-card"><h3>Prompt nâng cao</h3><p><b>Role prompting:</b> chỉ định vai trò để định hướng góc nhìn.</p><p><b>Few-shot:</b> đưa ví dụ đầu vào–đầu ra để mô hình hiểu mẫu.</p><p><b>Phân rã nhiệm vụ:</b> phân tích, lập kế hoạch, thực hiện, kiểm tra.</p><p><b>Ràng buộc đầu ra:</b> schema, bảng, độ dài, tiêu chí và trường hợp không được suy đoán.</p></article><article class="info-card"><h3>Quy trình làm việc an toàn</h3><ol><li>Đọc yêu cầu và xác định phần chưa biết.</li><li>Chọn công cụ, chuẩn bị dữ liệu không nhạy cảm.</li><li>Viết prompt rõ, chia nhỏ nhiệm vụ.</li><li>Kiểm chứng và chỉnh sửa bằng hiểu biết của mình.</li><li>Khai báo AI theo quy định.</li></ol></article></div></section>
+<section class="page" id="page-assistant">
+        <div class="assistant-shell">
+          <div class="assistant-top">
+            <div class="assistant-brand">
+              <div class="assistant-logo">AI</div>
+              <div>
+                <h1>N9 · ChatGPT Study Assistant</h1>
+                <p>Hỏi bài · Giải thích · Ôn tập · Lập trình</p>
+              </div>
+            </div>
+            <div class="assistant-state" id="assistantStatus" aria-live="polite">Sẵn sàng nhận câu hỏi</div>
+          </div>
+<div class="assistant-knowledge-note">
+            <b>Kho tri thức học phần</b>
+            <p>Đã chuẩn bị dữ liệu từ toàn bộ nội dung website Nhóm 9 (9 chương, câu hỏi/đáp án, PLP và Tầng Mây Social), giáo trình <i>Nhập môn Công nghệ Thông tin</i> và tài liệu trình chiếu Chương 9. Khi backend RAG phiên bản mới được triển khai, Trợ lý sẽ tìm đoạn liên quan và dùng chúng làm căn cứ trả lời.</p>
+            <small id="assistantKnowledgeStatus">Trạng thái kho tri thức sẽ hiển thị khi kết nối backend.</small>
+          </div>
+
+          <div class="assistant-chat-panel">
+            <div class="assistant-messages" id="assistantMessages" aria-live="polite">
+              <div class="assistant-message bot">
+                <b>Trợ lý Nhóm 9</b>
+                <p>Xin chào! Mình hỗ trợ 9 chương Nhập môn Công nghệ Thông tin, câu hỏi và đáp án ôn tập trên website, giáo trình DOCX, tài liệu PDF Chương 9, PLP và dự án Tầng Mây Social. Khi backend kho tri thức được kết nối, mình sẽ tìm nội dung liên quan để trả lời và nêu nguồn. Bạn muốn hỏi phần nào?</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="assistant-shortcuts" aria-label="Câu hỏi gợi ý">
+            <button type="button" class="assistant-chip" data-prompt="Giải thích giúp mình một khái niệm Python bằng ví dụ dễ hiểu.">Giải thích Python</button>
+            <button type="button" class="assistant-chip" data-prompt="Tạo 10 câu hỏi trắc nghiệm ôn tập 9 chương Nhập môn Công nghệ Thông tin, kèm đáp án và giải thích ngắn.">Tạo câu hỏi ôn tập</button>
+            <button type="button" class="assistant-chip" data-prompt="Phân tích dự án mạng xã hội mini của Nhóm 9: mục tiêu, chức năng chính, công nghệ và các bước kiểm thử.">Phân tích dự án</button>
+          </div>
+
+          <form class="assistant-composer" id="assistantForm">
+            <label for="assistantInput">Tin nhắn của bạn</label>
+            <textarea id="assistantInput" maxlength="4000" rows="3" placeholder="Nhập câu hỏi tại đây... (tối đa 4.000 ký tự)" required></textarea>
+            <div class="assistant-composer-foot">
+              <span>Enter để gửi · Shift + Enter để xuống dòng</span>
+              <div class="assistant-actions">
+                <button type="button" class="assistant-clear" id="assistantClear">Xóa cuộc trò chuyện</button>
+                <button type="submit" class="assistant-send" id="assistantSend">Gửi câu hỏi <span>↑</span></button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="page" id="page-plp">
+        <div class="page-intro"><div class="eyebrow">05 / KẾ HOẠCH CÁ NHÂN</div><h1>Lộ trình PLP 4 năm</h1><p>Mỗi thành viên có lộ trình riêng theo sở thích và mục tiêu nghề nghiệp.</p></div>
+        <div class="tabs" id="plpTabs">
+          <button class="tab active" data-plp="nam">Hoài Nam</button><button class="tab" data-plp="thang">Hoàng Thắng</button><button class="tab" data-plp="duc">Văn Đức</button><button class="tab" data-plp="hung">Minh Hưng</button><button class="tab" data-plp="nhan">Thành Nhân</button>
+        </div>
+        <div id="plpContent" class="plp-content"></div>
+        
+      </section>
+
+      <section class="page" id="page-product"><div class="page-intro"><div class="eyebrow">06 / SẢN PHẨM NHÓM</div><h1>Tầng Mây Social</h1><p>Nền tảng mạng xã hội học tập lấy cảm hứng từ trải nghiệm mạng xã hội hiện đại, tập trung kết nối sinh viên, chia sẻ kiến thức và cộng tác trong cộng đồng LHU.</p></div><div class="product-preview"><div class="mock-top"><span class="mock-logo">mây.</span><span>Bảng tin　Bạn bè　Nhóm　Tin nhắn　Thông báo</span><span class="mock-user">N</span></div><div class="mock-body"><div class="mock-compose"><b>Bạn đang nghĩ gì? Chia sẻ điều bạn đang học...</b><div class="mock-actions">＋ Ảnh / Video　　 ◉ Cảm xúc <button>Đăng bài</button></div></div><div class="mock-post"><div class="post-user"><span class="avatar small">M</span><div><b>Minh Anh</b><small>Nhóm học Python · vừa xong</small></div></div><p>Hôm nay mình đã hoàn thành bài tập về hàm và hiểu rõ hơn sự khác nhau giữa biến cục bộ với biến toàn cục.</p><div class="post-foot">♡ Thích　♧ Bình luận　↗ Chia sẻ　▣ Lưu</div></div></div></div><div class="product-actions"><button class="primary-btn" data-go="social">Trải nghiệm Tầng Mây Social <b>↗</b></button><span>Bản demo cục bộ · dữ liệu lưu trên trình duyệt</span></div><h2 class="subheading">Chức năng chính</h2><div class="feature-grid"><div><b>01 · Tài khoản & hồ sơ</b><p>Tạo tài khoản demo, đăng nhập, hồ sơ và chỉnh sửa thông tin.</p></div><div><b>02 · Bảng tin</b><p>Đăng bài chữ/ảnh, sửa/xóa bài của mình và tìm kiếm.</p></div><div><b>03 · Tương tác</b><p>Thích, bình luận, chia sẻ và lưu bài viết.</p></div><div><b>04 · Bạn bè</b><p>Tìm người dùng, gửi lời mời, chấp nhận và từ chối.</p></div><div><b>05 · Nhóm học tập</b><p>Tạo nhóm, tham gia nhóm và đăng bài theo cộng đồng.</p></div><div><b>06 · Tin & thông báo</b><p>Đăng tin ngắn, xem thông báo và đánh dấu đã đọc.</p></div><div><b>07 · Tin nhắn</b><p>Hộp thư hội thoại mô phỏng, gửi và lưu lịch sử cục bộ.</p></div><div><b>08 · Cá nhân hóa</b><p>Chế độ sáng/tối, trang cá nhân và bài đã lưu.</p></div><div><b>09 · An toàn cộng đồng</b><p>Báo cáo nội dung, quy tắc cộng đồng và xác nhận trước khi xóa.</p></div></div><div class="notice"><b>Phạm vi kỹ thuật:</b> bản hiện tại là prototype frontend, lưu dữ liệu trong localStorage của cùng trình duyệt/thiết bị. Đăng nhập là mô phỏng, chưa phải xác thực bảo mật; dữ liệu chưa đồng bộ nhiều người dùng. Muốn vận hành như mạng xã hội thật cần backend, cơ sở dữ liệu, xác thực an toàn, lưu trữ ảnh, phân quyền, chống spam, kiểm duyệt và HTTPS.</div></section>
+<section class="page" id="page-social">
+  <div class="page-intro"><div class="eyebrow">07 / CỘNG ĐỒNG HỌC TẬP</div><h1>Tầng Mây Social</h1><p>Mạng xã hội học tập được tích hợp trực tiếp trong website Nhóm 9. Đăng nhập demo, chia sẻ bài học, kết nối bạn bè và tham gia cộng đồng sinh viên.</p></div>
+  <div class="social-embed-note"><b>Đây là một phần của website Nhóm 9.</b> Bạn có thể sử dụng thanh điều hướng bên trong để chuyển giữa bảng tin, bạn bè, nhóm học tập, tin nhắn, thông báo và hồ sơ cá nhân. Dữ liệu demo được lưu trong trình duyệt hiện tại.</div>
+  <div class="social-embed-wrap"><iframe id="socialFrame" class="social-embed-frame" src="../social/index.html" title="Tầng Mây Social – Mạng xã hội học tập" loading="lazy"></iframe></div>
+</section>
+<section class="page" id="page-evidence"><div class="page-intro"><div class="eyebrow">08 / PHÂN CÔNG NHÓM</div><h1>Vai trò và trách nhiệm nhóm</h1><p>Phạm vi phụ trách của từng thành viên và nguyên tắc khai báo sử dụng AI trong quá trình học tập, xây dựng sản phẩm.</p></div><h2 class="subheading">Vai trò và trách nhiệm thành viên</h2><div class="work-table"><div class="work-head"><span>Thành viên</span><span>Phạm vi phụ trách</span><span>Tài liệu đối chiếu</span></div>
+<div class="work-row"><b>Trần Thế Hoài Nam</b><p>Phụ trách Trợ lý AI: xây dựng kho tri thức từ nội dung website và hai tài liệu học phần; tổ chức dữ liệu để AI truy xuất theo câu hỏi; phối hợp tích hợp API/backend và kiểm thử câu trả lời.</p><small>Kho tri thức JSON; tệp nội dung nguồn; cấu hình backend; kết quả kiểm thử và lịch sử commit thực tế.</small></div>
+<div class="work-row"><b>Lương Hoàng Thắng</b><p>Nghiên cứu ý tưởng game 3D “Hành Trình 3D: Thám Hiểm Đảo Mây”; thiết kế trải nghiệm, nhân vật, môi trường và cơ chế tương tác.</p><small>Bản mô tả game, thiết kế màn chơi/nhân vật, tệp dự án hoặc bản build nếu đã thực hiện.</small></div>
+<div class="work-row"><b>Vũ Văn Đức</b><p>Nghiên cứu cơ chế tương tác, kiểm thử thao tác và hỗ trợ hoàn thiện trải nghiệm theo phân công thực tế.</p><small>Test case, ghi nhận lỗi, commit hoặc ảnh/video chạy thử.</small></div>
+<div class="work-row"><b>Đặng Minh Hưng</b><p>Tổng hợp, biên tập nội dung 9 chương; rà soát thuật ngữ, tài liệu tham khảo và cấu trúc báo cáo/slide.</p><small>Bản thảo có lịch sử chỉnh sửa; danh mục nguồn; slide đã rà soát.</small></div>
+<div class="work-row"><b>Tô Thành Nhân</b><p>Nghiên cứu cấu trúc kỹ thuật Tầng Mây Social; phối hợp xây dựng hoặc kiểm tra giao diện, dữ liệu và chức năng.</p><small>Commit mã nguồn, hướng dẫn chạy, kết quả kiểm thử và ghi nhận lỗi.</small></div></div>
+
+<h2 class="subheading">Khai báo sử dụng AI</h2><div class="callout"><p>Nhóm có thể sử dụng AI để tham khảo ý tưởng, giải thích khái niệm, hỗ trợ diễn đạt hoặc gợi ý kỹ thuật. Báo cáo cuối cần nêu đúng công cụ, mục đích và phạm vi hỗ trợ theo quy định giảng viên. Nội dung và mã nguồn phải được thành viên đọc hiểu, kiểm tra, chỉnh sửa và chịu trách nhiệm. Không khai báo công cụ hoặc hoạt động AI nếu nhóm không thực sự sử dụng.</p></div></section>
+      <footer>NHÓM 9 · TẦNG MÂY <span>Học hỏi từ nền tảng · Phát triển bằng thực hành</span></footer>
+    </div>
+  </main>
+</div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>

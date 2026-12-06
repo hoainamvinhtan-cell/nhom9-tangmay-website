@@ -1,0 +1,787 @@
+NGUỒN: Website Nhóm 9 – Tầng Mây (bản đã cập nhật).
+
+[Website Nhóm 9 – Tầng Mây]
+Nhóm 9 | Tầng Mây
+☁
+NHÓM 9
+꧁Tầng Mây꧂
+HỒ SƠ ĐỒ ÁN
+⌂
+Tổng quan
+▤
+Nội dung học phần
+⌘
+Bản đồ nghề nghiệp
+✦
+Kỹ năng học đại học
+✳
+Cách dùng GenAI
+AI
+Trợ lý AI
+◷
+Lộ trình PLP 4 năm
+▣
+Sản phẩm nhóm
+◎
+Mạng xã hội
+☷
+Phân công nhóm
+Hồ sơ học tập · 2026
+☰
+KHOA CNTT
+/
+NHẬP MÔN NGÀNH
+ĐỒ ÁN CUỐI KỲ
+HỒ SƠ HỌC TẬP & ĐỒ ÁN NHÓM
+Chào mừng đến
+Nhóm 9 – Tầng Mây
+Hồ sơ học tập, lộ trình cá nhân và sản phẩm của Nhóm 9.
+Khám phá hồ sơ
+↗
+☁
+TẦNG MÂY
+LEARN · BUILD · SHARE
+01 / Học tập
+02 / Sáng tạo
+PHÂN CÔNG
+05
+Vai trò nhóm　↗
+CHƯƠNG HỌC
+09
+Nội dung học phần　↗
+KẾ HOẠCH
+04
+Năm đại học　↗
+SẢN PHẨM
+01
+Ứng dụng mạng xã hội mini　↗
+01 / KIẾN THỨC NỀN
+Nội dung học phần
+Nội dung 9 chương của học phần Nhập môn Công nghệ Thông tin (111106).
+Chọn một chương để mở trang học riêng, gồm kiến thức trọng tâm, liên hệ thực tế, bài thực hành và câu hỏi tự ôn có đáp án.
+Chuẩn đầu ra học phần (CLO) – theo Giáo trình Nhập môn CNTT, Khoa CNTT – LHU
+Học phần 111106 có bốn chuẩn đầu ra. Nội dung CLO giữ theo giáo trình; các biểu hiện và minh chứng dưới đây được diễn giải chi tiết để sinh viên hiểu cách rèn luyện và tự đánh giá.
+CLO1 · CHƯƠNG 1–4
+Thu thập và tổng hợp thông tin
+Thu thập, tổng hợp được thông tin về Khoa CNTT – LHU, chương trình đào tạo chuẩn ABET, ngành nghề và các kỹ năng cần có khi học đại học.
+Biểu hiện cần đạt
+Tra cứu thông tin từ website, giáo trình, LMS và kênh chính thức của Trường/Khoa.
+Phân biệt thông tin về Trường, Khoa, ngành và chương trình; ghi nguồn, thời điểm.
+Giải thích ABET kiểm định chương trình; phân biệt PEO, PLO, PI và CLO theo giáo trình.
+So sánh các hướng nghề, nhận diện kỹ năng nền tảng và xây dựng định hướng cá nhân.
+Minh chứng đánh giá
+Bài tập Chương 1–4; hồ sơ tìm hiểu Khoa/ngành; bảng so sánh nghề; hồ sơ định hướng nghề nghiệp.
+CLO2 · CHƯƠNG 5–8
+Ứng dụng GenAI và công cụ số
+Áp dụng hiệu quả trí tuệ nhân tạo tạo sinh (ChatGPT, Google Gemini) và công cụ số vào học tập, tra cứu, đọc hiểu, lập trình và giải quyết bài toán kỹ thuật.
+Biểu hiện cần đạt
+Chọn công cụ phù hợp: hỏi đáp, tìm kiếm, đọc tài liệu, dịch thuật, tạo học liệu hoặc hỗ trợ lập trình.
+Viết prompt rõ vai trò, bối cảnh, nhiệm vụ, ràng buộc và định dạng đầu ra.
+Dùng AI tóm tắt, trích xuất thuật ngữ, tạo câu hỏi/flashcard, phân tích lỗi và gợi ý kiểm thử.
+Đối chiếu kết quả AI với tài liệu gốc, nguồn đáng tin cậy và kết quả chạy thử.
+Không nhập mật khẩu, API key, dữ liệu nhạy cảm hoặc mã nguồn nội bộ chưa được phép.
+Minh chứng đánh giá
+Bài tập Chương 5–8; học liệu đã kiểm tra; bài thực hành lập trình có kiểm thử; thư viện prompt cá nhân khi được yêu cầu.
+CLO3 · CHƯƠNG 7, 9
+Viết báo cáo và trình bày học thuật
+Soạn thảo, viết báo cáo học thuật, biên tập văn bản kỹ thuật và trình bày sản phẩm đồ án đúng quy chuẩn định dạng và liêm chính học thuật.
+Biểu hiện cần đạt
+Xây dựng báo cáo có đặt vấn đề, mục tiêu, tổng quan, phân tích/thiết kế, triển khai, kiểm thử, đánh giá và kết luận.
+Biên tập văn bản rõ ràng; dùng thuật ngữ nhất quán; chú thích hình, bảng và nguồn.
+Kiểm tra tác giả, ngày, đường dẫn và độ tin cậy của tài liệu tham khảo.
+Trình bày sản phẩm bằng báo cáo, slide và demo; nêu đúng kết quả, hạn chế.
+Khai báo AI trung thực và chịu trách nhiệm về nội dung cuối cùng.
+Minh chứng đánh giá
+Báo cáo đồ án cuối kỳ; slide; tài liệu kỹ thuật; phần trình bày và phản biện.
+CLO4 · CHƯƠNG 4–6, 9
+Tổ chức công việc và cộng tác nhóm
+Vận dụng kỹ năng tổ chức công việc cá nhân, lập kế hoạch học tập 4 năm và cộng tác làm việc nhóm linh hoạt theo mục tiêu đề ra.
+Biểu hiện cần đạt
+Chuyển mục tiêu thành đầu việc, thời hạn và kết quả cần đạt.
+Quản lý lịch học, thời gian tự học, tài liệu và nguồn lực cá nhân.
+Xây dựng PLP 4 năm theo học tập; kỹ năng/chứng chỉ; hoạt động/dự án; liên hệ PLO.
+Thống nhất vai trò, phạm vi, cách trao đổi và tích hợp sản phẩm nhóm.
+Ghi nhận đóng góp đúng thực tế, hỗ trợ đồng đội và điều chỉnh khi có thay đổi.
+Minh chứng đánh giá
+PLP cá nhân 4 năm; kế hoạch học tập; báo cáo nhóm; phân công và nhật ký đóng góp thực tế.
+Liên hệ CLO – PI – PLO theo giáo trình LHU
+CLO1
+PI 2.1 → PLO2
+Bài tập Chương 1–4, hồ sơ nghề nghiệp.
+CLO2
+PI 2.1 → PLO2
+Bài tập Chương 5–8, thư viện prompt và thực hành công cụ.
+CLO3
+PI 3.1 → PLO3
+Báo cáo đồ án và trình bày học thuật.
+CLO4
+PI 5.1 → PLO5
+Kế hoạch 4 năm và đồ án nhóm.
+Đây là liên hệ CLO–PI–PLO được nêu trong giáo trình học phần; đánh giá chính thức thực hiện theo đề cương và rubric giảng viên áp dụng.
+02 / ĐỊNH HƯỚNG
+Bản đồ nghề nghiệp CNTT
+Hệ thống hóa các lĩnh vực và vị trí được giới thiệu trong giáo trình Nhập môn CNTT của Khoa CNTT – LHU. Sinh viên năm nhất nên trải nghiệm nhiều hướng trước khi chọn chuyên sâu.
+1 · Khám phá
+Đọc mô tả nghề, thử bài tập nhỏ, trao đổi với giảng viên và cựu sinh viên.
+2 · Xây nền
+Lập trình, toán, tiếng Anh, cơ sở dữ liệu, mạng và kỹ năng nhóm.
+3 · Trải nghiệm
+Làm dự án, tham gia câu lạc bộ, cuộc thi hoặc thực tập.
+4 · Chuyên sâu
+Hoàn thiện dự án, portfolio, kỹ năng phỏng vấn và tự học.
+⌘
+A. Phát triển phần mềm
+Xây dựng ứng dụng web, di động và phần mềm doanh nghiệp qua các bước phân tích yêu cầu, thiết kế, lập trình, kiểm thử, triển khai, bảo trì.
+Vị trí
+Front-end: giao diện, tương tác, responsive và khả năng truy cập.
+Back-end: API, nghiệp vụ, xác thực, dữ liệu và tích hợp.
+Full-stack: phối hợp cả frontend và backend.
+Software Engineer/Architect: thiết kế giải pháp và cấu trúc hệ thống.
+Tester/QA: lập test case, tìm lỗi, đánh giá chất lượng.
+Business Analyst, Bridge Engineer, Project Manager: phân tích yêu cầu, kết nối và điều phối dự án.
+Nền tảng: lập trình, cấu trúc dữ liệu & giải thuật, cơ sở dữ liệu, kỹ nghệ phần mềm, Git, kiểm thử.
+▦
+B. Dữ liệu & trí tuệ nhân tạo
+Thu thập, làm sạch, phân tích dữ liệu; xây dựng mô hình dự đoán hoặc ứng dụng AI hỗ trợ quyết định và tự động hóa.
+Vị trí
+Data Analyst: truy vấn, phân tích và trực quan hóa.
+Data Engineer: xây dựng luồng thu thập và xử lý dữ liệu.
+AI/ML Engineer: phát triển, đánh giá và tích hợp mô hình.
+AI Application Developer: tích hợp mô hình ngôn ngữ và API vào sản phẩm.
+Nền tảng: Python, SQL, xác suất thống kê, đại số tuyến tính, thuật toán và đánh giá mô hình.
+⌁
+C. Mạng, hệ thống & Cloud
+Thiết kế, triển khai và giám sát hạ tầng mạng, máy chủ, dịch vụ đám mây và hệ thống vận hành.
+Vị trí
+Network Engineer/Administrator: cấu hình và xử lý sự cố mạng.
+System Administrator: quản trị máy chủ, hệ điều hành và tài khoản.
+Cloud Engineer: triển khai tài nguyên và giám sát cloud.
+DevOps/SRE: tự động hóa build, test, deploy và giám sát.
+Technical Support: hỗ trợ người dùng và khắc phục sự cố.
+Nền tảng: mạng, Linux/Windows Server, ảo hóa, cloud, scripting, container và CI/CD.
+◈
+D. An toàn thông tin
+Bảo vệ ứng dụng, thiết bị, hạ tầng và dữ liệu trước các mối đe dọa; giảm thiểu rủi ro và hỗ trợ ứng phó sự cố.
+Vị trí
+Security Analyst: theo dõi cảnh báo và phân tích sự kiện.
+Application Security: rà soát rủi ro thiết kế và mã nguồn.
+Security Engineer: triển khai công cụ và biện pháp bảo vệ.
+Incident Response: hỗ trợ điều tra và khắc phục sự cố.
+Nền tảng: mạng, hệ điều hành, lập trình, mật mã căn bản, quản lý rủi ro và đạo đức.
+▤
+E. Hệ thống thông tin & phân tích
+Kết nối mục tiêu tổ chức với giải pháp công nghệ; phân tích quy trình, dữ liệu và yêu cầu người dùng.
+Vị trí
+Business Analyst: thu thập và đặc tả yêu cầu.
+System Analyst: mô hình hóa hệ thống, luồng dữ liệu và tích hợp.
+Database Administrator: quản trị, sao lưu và tối ưu dữ liệu.
+IT Consultant: tư vấn lựa chọn và triển khai giải pháp.
+Nền tảng: phân tích quy trình, SQL, mô hình hóa, giao tiếp và viết tài liệu.
+✧
+F. Đa phương tiện, UI/UX & sản phẩm
+Thiết kế trải nghiệm, giao diện, nội dung số và sản phẩm tương tác; phối hợp với nhóm kỹ thuật để hiện thực hóa.
+Vị trí
+UI Designer: thiết kế thành phần giao diện.
+UX Designer/Researcher: nghiên cứu nhu cầu và kiểm thử khả dụng.
+Multimedia Designer: đồ họa, video và nội dung đa phương tiện.
+Product Owner/Specialist: ưu tiên tính năng và phản hồi người dùng.
+Nền tảng: nguyên tắc thiết kế, công cụ tạo mẫu, HTML/CSS, nghiên cứu người dùng và trình bày.
+Năng lực chung
+Nền tảng lập trình, tư duy thuật toán và giải quyết vấn đề.
+Đọc tài liệu tiếng Anh và tự học công nghệ mới.
+Giao tiếp, viết tài liệu, làm việc nhóm và quản lý thời gian.
+Đạo đức nghề nghiệp, bảo vệ dữ liệu, bản quyền và an toàn thông tin.
+Dùng AI hỗ trợ nhưng không thay thế phán đoán kỹ thuật.
+Cách chọn hướng nghề
+Đọc nhiệm vụ thực tế của vị trí, không chỉ nhìn tên nghề.
+Chọn một kỹ năng nền để thử trong 2–4 tuần.
+Làm sản phẩm nhỏ có thể trình diễn và nhận góp ý.
+So sánh hứng thú, khả năng và yêu cầu tuyển dụng.
+Cập nhật PLP mỗi học kỳ; không cần chốt nghề ngay năm nhất.
+
+03 / PHƯƠNG PHÁP
+Kỹ năng học đại học
+Học đại học đòi hỏi tự chủ, chủ động tìm tài liệu, thực hành thường xuyên và chịu trách nhiệm với kết quả. Nội dung theo Chương 4 giáo trình LHU.
+1. Khác biệt giữa phổ thông và đại học
+Tự quản lý
+Theo dõi đề cương, lịch học, điều kiện tiên quyết, hạn nộp và kết quả học tập.
+Tăng tự học
+Đọc trước giáo trình, làm bài tập, luyện lập trình và chuẩn bị câu hỏi.
+Nhiều nguồn học liệu
+Kết hợp giáo trình, LMS, tài liệu chính thức, bài báo và tài liệu tiếng Anh.
+Tự xây dựng lịch
+Sắp xếp thời khóa biểu, tự học, ôn tập, làm dự án và nghỉ ngơi.
+2. Chu trình học sâu
+Trước buổi học
+Đọc mục tiêu, tiêu đề, thuật ngữ và ví dụ; ghi câu hỏi.
+Trong buổi học
+Ghi ý chính, điều kiện áp dụng, ví dụ và điểm chưa hiểu.
+Thực hành
+Tự gõ mã, chạy ví dụ, thay đổi đầu vào và quan sát kết quả.
+Ôn chủ động
+Đóng tài liệu và tự giải thích; làm bài không nhìn lời giải.
+Ôn cách quãng
+Ôn lại theo khoảng thời gian, dùng câu hỏi và flashcard.
+3. Quản lý thời gian và mục tiêu
+Lập lịch tuần, cố định giờ học, tự học, nghỉ ngơi và hoạt động cá nhân.
+Chia bài lớn thành đầu việc nhỏ; dự trù thời gian sửa lỗi và kiểm tra.
+Đặt mục tiêu SMART: cụ thể, đo được, khả thi, liên quan và có thời hạn.
+Cuối tuần xem việc hoàn thành, việc trễ, nguyên nhân và điều chỉnh.
+4. Đọc tài liệu và ghi chép
+Xem mục lục, tiêu đề, hình, bảng và tóm tắt trước khi đọc chi tiết.
+Đánh dấu khái niệm, định nghĩa, điều kiện, ví dụ và điểm chưa rõ.
+Ghi chú bằng lời của mình; phân biệt trích dẫn và diễn giải.
+Lập bảng thuật ngữ Anh–Việt, giữ nguyên tên API/hàm/ký hiệu.
+5. Tư duy giải quyết vấn đề và lập trình
+Xác định đầu vào, đầu ra, ràng buộc và trường hợp biên.
+Phân rã bài toán; viết giả mã hoặc sơ đồ trước khi code.
+Đặt tên rõ nghĩa, hàm có nhiệm vụ cụ thể, định dạng nhất quán.
+Chạy nhiều bộ dữ liệu; đọc lỗi và tìm nguyên nhân.
+Không dùng mã không hiểu; kiểm tra giấy phép và bảo mật.
+6. Giao tiếp học thuật qua email
+Dùng email sinh viên @lhu.edu.vn để liên hệ chính thức.
+Tiêu đề nêu mã học phần/lớp và mục đích.
+Mở đầu lịch sự; giới thiệu họ tên/lớp khi cần.
+Mô tả vấn đề, yêu cầu/đề xuất rõ và đính kèm minh chứng.
+Kết thư cảm ơn, chữ ký gồm họ tên, MSSV, lớp, Khoa CNTT.
+7. Làm việc nhóm
+Thống nhất mục tiêu, phạm vi, vai trò, đầu ra và quy tắc trao đổi.
+Chia nhiệm vụ cân bằng; mỗi người hiểu phần việc và bức tranh chung.
+Dùng Git quản lý phiên bản; commit rõ; review trước khi tích hợp.
+Báo sớm khó khăn; góp ý vào sản phẩm, không công kích cá nhân.
+Ghi nhận đóng góp đúng thực tế, không nhận công của người khác.
+8. Đạo đức và tác phong chuyên nghiệp
+Trung thực trong kiểm tra, báo cáo và khai báo hỗ trợ AI.
+Tôn trọng bản quyền, giấy phép MIT/Apache/GPL và điều kiện sử dụng.
+Bảo vệ dữ liệu cá nhân, tài khoản, mã nguồn và thông tin nội bộ.
+Không tuyên bố tính năng chưa kiểm thử là đã hoàn thành.
+Tiếp nhận phản hồi, học từ lỗi và học tập suốt đời.
+Các kênh học tập tại LHU
+Email sinh viên:
+liên hệ chính thức.
+learn.lhu.edu.vn:
+bài giảng, tài liệu, nộp bài, quiz và diễn đàn.
+Cổng thông tin sinh viên:
+đăng ký học phần, thời khóa biểu, điểm và học phí.
+Cố vấn học tập:
+tư vấn lộ trình và khó khăn học vụ.
+Văn phòng Khoa:
+thủ tục và thông báo của Khoa.
+Tự đánh giá cuối tuần
+Tôi đã học được khái niệm/kỹ năng nào?
+Tôi tự làm được bài tập/chức năng gì?
+Phần nào chưa hiểu, cần hỏi ai hoặc tìm tài liệu nào?
+Thời gian học đã hợp lý chưa?
+Ba việc ưu tiên tuần tới là gì?
+04 / CÔNG CỤ SỐ
+Cách dùng GenAI
+GenAI hỗ trợ học tập và sáng tạo; sinh viên phải hiểu, kiểm chứng, chỉnh sửa và chịu trách nhiệm. Nội dung theo Chương 5–8 giáo trình LHU.
+BA NGUYÊN TẮC
+AI hỗ trợ · Người học chịu trách nhiệm · Luôn kiểm chứng
+Minh bạch công cụ và mục đích; không sao chép mù quáng; tuân thủ quy định liêm chính học thuật.
+✳
+1. GenAI và LLM
+AI tạo sinh có thể tạo văn bản, mã nguồn, hình ảnh, âm thanh và nội dung đa phương tiện. Mô hình ngôn ngữ lớn tạo ngôn ngữ dựa trên ngữ cảnh; câu trả lời trôi chảy không đảm bảo chính xác.
+Ứng dụng: giải thích, ví dụ, tóm tắt, dịch, tạo câu hỏi và hỗ trợ code.
+Rủi ro: sai dữ kiện, bịa nguồn, bỏ sót điều kiện hoặc lỗi thời.
+Người học phải kiểm tra bằng nguồn gốc.
+2. Chọn công cụ theo nhiệm vụ
+ChatGPT, Claude, Gemini, Copilot: hỏi đáp, giải thích, viết nháp, phân tích, code.
+NotebookLM: hỏi đáp/tổng hợp dựa trên tài liệu được cung cấp.
+Perplexity: khám phá nguồn web; cần mở và đánh giá từng nguồn.
+GitHub Copilot và công cụ AI trong IDE: gợi ý mã, giải thích và gỡ lỗi.
+Giao diện, tính năng, điều khoản và chính sách dữ liệu thay đổi; kiểm tra trang chính thức.
+3. An toàn tài khoản và dữ liệu
+Dùng mật khẩu mạnh, riêng; bật xác thực nhiều yếu tố.
+Không chia sẻ tài khoản, mã xác thực, mật khẩu hay API key.
+Không nhập dữ liệu cá nhân nhạy cảm, dữ liệu khách hàng, mã nguồn nội bộ.
+Ẩn danh dữ liệu và tuân thủ chính sách của Trường/nhà cung cấp.
+Với API, lưu khóa ở backend/biến môi trường, không nhúng vào frontend.
+4. Prompt căn bản – 5 phần
+Vai trò:
+AI hỗ trợ ở vai trò nào?
+Bối cảnh:
+môn học, trình độ, vấn đề và dữ liệu.
+Nhiệm vụ:
+yêu cầu cụ thể.
+Ràng buộc:
+phạm vi, độ dài, ngôn ngữ, điều không được làm.
+Định dạng:
+bảng, dàn ý, đoạn văn hay mã nguồn.
+5. Đọc, tóm tắt và ghi nhớ
+Tóm tắt 3 ý, khoảng 50 từ, theo luận điểm–dẫn chứng–kết luận hoặc bản chi tiết.
+Trích xuất thuật ngữ Anh–Việt, định nghĩa và ví dụ.
+Tạo đề cương, sơ đồ khái niệm, câu hỏi và flashcard.
+Đối chiếu định nghĩa, số liệu và ngoại lệ với tài liệu gốc.
+Tự trả lời trước khi xem đáp án; ôn tập cách quãng.
+6. Dịch thuật và biên tập
+Cung cấp chủ đề, người đọc và đoạn gốc.
+Giữ nguyên tên hàm, API, ký hiệu và đơn vị.
+Lập bảng thuật ngữ để nhất quán.
+Yêu cầu sửa câu nhưng không đổi nghĩa chuyên môn.
+Đối chiếu nguyên bản, kiểm tra số liệu và câu phủ định.
+7. Kiểm chứng và ảo giác AI
+Tách câu trả lời thành các tuyên bố cần kiểm tra.
+Truy nguồn: website chính thức, tài liệu kỹ thuật, bài báo.
+Kiểm tra tác giả, ngày, đơn vị xuất bản và ngữ cảnh.
+Đối chiếu nguồn độc lập khi thông tin quan trọng.
+Với mã: chạy thử, kiểm tra test case và bảo mật.
+Không dùng DOI, số liệu hoặc trích dẫn AI nêu nếu chưa xác minh.
+8. AI hỗ trợ lập trình
+Cung cấp mã tối thiểu, lỗi, ngôn ngữ, môi trường và bước tái hiện.
+Yêu cầu phân tích nguyên nhân trước khi sửa.
+Đọc diff, giải thích thay đổi, chỉ chấp nhận mã mình hiểu.
+Test dữ liệu thường, biên, rỗng, sai định dạng và ngoại lệ.
+Kiểm tra kết quả trước/sau, bảo mật và giấy phép.
+Prompt mẫu học tập
+Sao chép
+Bạn là trợ giảng học phần Nhập môn Công nghệ Thông tin dành cho sinh viên năm nhất LHU. Bối cảnh: [môn học, kiến thức hiện có và tài liệu được phép dùng]. Nhiệm vụ: [yêu cầu cụ thể]. Hãy giải thích từng bước, dùng ví dụ dễ hiểu và nêu giả định. Ràng buộc: không tự tạo nguồn, số liệu hoặc API; nếu thiếu thông tin hãy nói rõ. Đầu ra: (1) khái niệm, (2) ví dụ, (3) lỗi thường gặp, (4) câu hỏi tự kiểm tra, (5) cách tôi tự xác minh.
+Prompt nâng cao
+Role prompting:
+chỉ định vai trò để định hướng góc nhìn.
+Few-shot:
+đưa ví dụ đầu vào–đầu ra để mô hình hiểu mẫu.
+Phân rã nhiệm vụ:
+phân tích, lập kế hoạch, thực hiện, kiểm tra.
+Ràng buộc đầu ra:
+schema, bảng, độ dài, tiêu chí và trường hợp không được suy đoán.
+Quy trình làm việc an toàn
+Đọc yêu cầu và xác định phần chưa biết.
+Chọn công cụ, chuẩn bị dữ liệu không nhạy cảm.
+Viết prompt rõ, chia nhỏ nhiệm vụ.
+Kiểm chứng và chỉnh sửa bằng hiểu biết của mình.
+Khai báo AI theo quy định.
+
+AI
+N9 · ChatGPT Study Assistant
+Hỏi bài · Giải thích · Ôn tập · Lập trình
+Sẵn sàng nhận câu hỏi
+
+Kho tri thức học phần
+Đã chuẩn bị dữ liệu từ toàn bộ nội dung website Nhóm 9 (9 chương, câu hỏi/đáp án, PLP và Tầng Mây Social), giáo trình
+Nhập môn Công nghệ Thông tin
+và tài liệu trình chiếu Chương 9. Khi backend RAG phiên bản mới được triển khai, Trợ lý sẽ tìm đoạn liên quan và dùng chúng làm căn cứ trả lời.
+Trạng thái kho tri thức sẽ hiển thị khi kết nối backend.
+Trợ lý Nhóm 9
+Xin chào! Mình hỗ trợ 9 chương Nhập môn Công nghệ Thông tin, câu hỏi và đáp án ôn tập trên website, giáo trình DOCX, tài liệu PDF Chương 9, PLP và dự án Tầng Mây Social. Khi backend kho tri thức được kết nối, mình sẽ tìm nội dung liên quan để trả lời và nêu nguồn. Bạn muốn hỏi phần nào?
+Giải thích Python
+Tạo câu hỏi ôn tập
+Phân tích dự án
+Tin nhắn của bạn
+Enter để gửi · Shift + Enter để xuống dòng
+Xóa cuộc trò chuyện
+Gửi câu hỏi
+↑
+05 / KẾ HOẠCH CÁ NHÂN
+Lộ trình PLP 4 năm
+Mỗi thành viên có lộ trình riêng theo sở thích và mục tiêu nghề nghiệp.
+Hoài Nam
+Hoàng Thắng
+Văn Đức
+Minh Hưng
+Thành Nhân
+
+06 / SẢN PHẨM NHÓM
+Tầng Mây Social
+Nền tảng mạng xã hội học tập lấy cảm hứng từ trải nghiệm mạng xã hội hiện đại, tập trung kết nối sinh viên, chia sẻ kiến thức và cộng tác trong cộng đồng LHU.
+mây.
+Bảng tin　Bạn bè　Nhóm　Tin nhắn　Thông báo
+N
+Bạn đang nghĩ gì? Chia sẻ điều bạn đang học...
+＋ Ảnh / Video　　 ◉ Cảm xúc
+Đăng bài
+M
+Minh Anh
+Nhóm học Python · vừa xong
+Hôm nay mình đã hoàn thành bài tập về hàm và hiểu rõ hơn sự khác nhau giữa biến cục bộ với biến toàn cục.
+♡ Thích　♧ Bình luận　↗ Chia sẻ　▣ Lưu
+Trải nghiệm Tầng Mây Social
+↗
+Bản demo cục bộ · dữ liệu lưu trên trình duyệt
+Chức năng chính
+01 · Tài khoản & hồ sơ
+Tạo tài khoản demo, đăng nhập, hồ sơ và chỉnh sửa thông tin.
+02 · Bảng tin
+Đăng bài chữ/ảnh, sửa/xóa bài của mình và tìm kiếm.
+03 · Tương tác
+Thích, bình luận, chia sẻ và lưu bài viết.
+04 · Bạn bè
+Tìm người dùng, gửi lời mời, chấp nhận và từ chối.
+05 · Nhóm học tập
+Tạo nhóm, tham gia nhóm và đăng bài theo cộng đồng.
+06 · Tin & thông báo
+Đăng tin ngắn, xem thông báo và đánh dấu đã đọc.
+07 · Tin nhắn
+Hộp thư hội thoại mô phỏng, gửi và lưu lịch sử cục bộ.
+08 · Cá nhân hóa
+Chế độ sáng/tối, trang cá nhân và bài đã lưu.
+09 · An toàn cộng đồng
+Báo cáo nội dung, quy tắc cộng đồng và xác nhận trước khi xóa.
+Phạm vi kỹ thuật:
+bản hiện tại là prototype frontend, lưu dữ liệu trong localStorage của cùng trình duyệt/thiết bị. Đăng nhập là mô phỏng, chưa phải xác thực bảo mật; dữ liệu chưa đồng bộ nhiều người dùng. Muốn vận hành như mạng xã hội thật cần backend, cơ sở dữ liệu, xác thực an toàn, lưu trữ ảnh, phân quyền, chống spam, kiểm duyệt và HTTPS.
+07 / CỘNG ĐỒNG HỌC TẬP
+Tầng Mây Social
+Mạng xã hội học tập được tích hợp trực tiếp trong website Nhóm 9. Đăng nhập demo, chia sẻ bài học, kết nối bạn bè và tham gia cộng đồng sinh viên.
+Đây là một phần của website Nhóm 9.
+Bạn có thể sử dụng thanh điều hướng bên trong để chuyển giữa bảng tin, bạn bè, nhóm học tập, tin nhắn, thông báo và hồ sơ cá nhân. Dữ liệu demo được lưu trong trình duyệt hiện tại.
+08 / PHÂN CÔNG NHÓM
+Vai trò và trách nhiệm nhóm
+Phạm vi phụ trách của từng thành viên và nguyên tắc khai báo sử dụng AI trong quá trình học tập, xây dựng sản phẩm.
+Vai trò và trách nhiệm thành viên
+Thành viên
+Phạm vi phụ trách
+Tài liệu đối chiếu
+Trần Thế Hoài Nam
+Phụ trách Trợ lý AI: xây dựng kho tri thức từ nội dung website và hai tài liệu học phần; tổ chức dữ liệu để AI truy xuất theo câu hỏi; phối hợp tích hợp API/backend và kiểm thử câu trả lời.
+Kho tri thức JSON; tệp nội dung nguồn; cấu hình backend; kết quả kiểm thử và lịch sử commit thực tế.
+Lương Hoàng Thắng
+Nghiên cứu ý tưởng game 3D “Hành Trình 3D: Thám Hiểm Đảo Mây”; thiết kế trải nghiệm, nhân vật, môi trường và cơ chế tương tác.
+Bản mô tả game, thiết kế màn chơi/nhân vật, tệp dự án hoặc bản build nếu đã thực hiện.
+Vũ Văn Đức
+Nghiên cứu cơ chế tương tác, kiểm thử thao tác và hỗ trợ hoàn thiện trải nghiệm theo phân công thực tế.
+Test case, ghi nhận lỗi, commit hoặc ảnh/video chạy thử.
+Đặng Minh Hưng
+Tổng hợp, biên tập nội dung 9 chương; rà soát thuật ngữ, tài liệu tham khảo và cấu trúc báo cáo/slide.
+Bản thảo có lịch sử chỉnh sửa; danh mục nguồn; slide đã rà soát.
+Tô Thành Nhân
+Nghiên cứu cấu trúc kỹ thuật Tầng Mây Social; phối hợp xây dựng hoặc kiểm tra giao diện, dữ liệu và chức năng.
+Commit mã nguồn, hướng dẫn chạy, kết quả kiểm thử và ghi nhận lỗi.
+
+Khai báo sử dụng AI
+Nhóm có thể sử dụng AI để tham khảo ý tưởng, giải thích khái niệm, hỗ trợ diễn đạt hoặc gợi ý kỹ thuật. Báo cáo cuối cần nêu đúng công cụ, mục đích và phạm vi hỗ trợ theo quy định giảng viên. Nội dung và mã nguồn phải được thành viên đọc hiểu, kiểm tra, chỉnh sửa và chịu trách nhiệm. Không khai báo công cụ hoặc hoạt động AI nếu nhóm không thực sự sử dụng.
+NHÓM 9 · TẦNG MÂY
+Học hỏi từ nền tảng · Phát triển bằng thực hành
+
+[Ứng dụng Tầng Mây Social]
+Tầng Mây Social
+mây.
+⌂
+♧
+▦
+✉
+♢
+🏠 Bảng tin
+👥 Bạn bè
+👨‍👩‍👧 Nhóm học tập
+🔖 Đã lưu
+💬 Tin nhắn
+🔔 Thông báo
+🌙 Đổi giao diện
+Tầng Mây Social · Bản demo học tập
+Cộng đồng gợi ý
+💻 Lập trình & Công nghệ
+Chia sẻ kiến thức CNTT
+📚 Góc học tập LHU
+Học cùng nhau mỗi ngày
+🎮 Game Dev Việt Nam
+Thiết kế và phát triển game
+Không đăng dữ liệu cá nhân nhạy cảm.
+
+CHƯƠNG 01: Khoa Công nghệ Thông tin và bức tranh ngành
+Chương mở đầu giúp sinh viên hiểu môi trường học tập tại Trường Đại học Lạc Hồng, vai trò của Khoa CNTT và bức tranh rộng hơn của ngành công nghệ. Đây là bước định vị bản thân: học ngành gì, học ở đâu, cần dùng những kênh hỗ trợ nào và nên bắt đầu xây nền tảng ra sao.
+Trường và Khoa CNTT
+Giáo trình giới thiệu lịch sử hình thành Trường Đại học Lạc Hồng, vị trí của Khoa CNTT, các trung tâm và chương trình kết nối học thuật như Build-IT, Oracle Academy và Cisco Networking Academy. Khi sử dụng số liệu về trường, chương trình kiểm định hoặc hợp tác, sinh viên cần kiểm tra lại trên nguồn chính thức và ghi rõ thời điểm truy cập vì thông tin có thể thay đổi.
+Khái niệm và phạm vi ngành
+Công nghệ thông tin là tập hợp phương pháp khoa học, công nghệ và công cụ kỹ thuật dùng để tạo lập, thu thập, xử lý, lưu trữ, truyền đưa và trao đổi thông tin số. Phạm vi này bao gồm thuật toán, phần mềm, dữ liệu, mạng, thiết bị, dịch vụ đám mây và các hệ thống AI. CNTT có liên hệ với Khoa học máy tính, Kỹ thuật phần mềm, Hệ thống thông tin, Mạng máy tính và An toàn thông tin nhưng mỗi ngành có trọng tâm riêng.
+Môi trường học tập
+Sinh viên cần làm quen email trường, LMS, cổng thông tin sinh viên, cố vấn học tập và Văn phòng Khoa. Đại học đòi hỏi tính tự chủ: theo dõi lịch học, hạn nộp, tài liệu và kết quả học tập. Hệ sinh thái học tập còn gồm câu lạc bộ, nhóm học tập, cuộc thi, hoạt động nghiên cứu và các chương trình kết nối doanh nghiệp.
+Liên hệ thực tế: Với dự án mạng xã hội mini của nhóm, kiến thức chương này giúp xác định người dùng mục tiêu là sinh viên, vấn đề cần giải quyết là chia sẻ thông tin học tập và trao đổi trong cộng đồng. Trước khi lập trình, nhóm phải khảo sát nhu cầu, xác định phạm vi và tìm nguồn tin đáng tin cậy.
+Bài thực hành: Lập một trang giới thiệu Khoa CNTT có dẫn nguồn; so sánh hai ngành gần nhau; viết mục tiêu năm nhất 150–200 từ và nêu một hoạt động học thuật muốn tham gia.
+Câu hỏi tự ôn:
+1. Công nghệ thông tin gồm những phương pháp, công nghệ và công cụ nào?
+2. CNTT khác Khoa học máy tính và Kỹ thuật phần mềm ở điểm nào?
+3. Sinh viên cần sử dụng những kênh chính thức nào để theo dõi việc học?
+4. Vì sao phải kiểm chứng số liệu và thông tin giới thiệu về một tổ chức?
+Đáp án:
+Câu 1: Công nghệ thông tin kết hợp phương pháp khoa học (như thuật toán, cấu trúc dữ liệu, mô hình hóa), công nghệ (phần mềm, cơ sở dữ liệu, mạng, cloud, AI) và công cụ kỹ thuật (máy tính, thiết bị mạng, thiết bị di động, cảm biến) để xử lý thông tin số.
+Câu 2: CNTT có phạm vi ứng dụng tổng hợp nhiều công nghệ. Khoa học máy tính tập trung nền tảng lý thuyết, thuật toán và tính toán; Kỹ thuật phần mềm tập trung quy trình xây dựng phần mềm như phân tích yêu cầu, thiết kế, kiểm thử và bảo trì.
+Câu 3: Cần theo dõi email sinh viên, hệ thống học tập trực tuyến (LMS), cổng thông tin sinh viên, cố vấn học tập và thông báo từ Văn phòng Khoa. Mỗi kênh phục vụ một việc như nhận thông báo, học và nộp bài, xem lịch/điểm hoặc được tư vấn.
+Câu 4: Thông tin và số liệu có thể thay đổi hoặc bị trình bày thiếu bối cảnh. Kiểm chứng bằng nguồn chính thức, ghi rõ thời điểm và đối chiếu trước khi trích dẫn giúp báo cáo chính xác, tránh lan truyền thông tin sai.
+
+CHƯƠNG 02: Chương trình đào tạo chuẩn ABET và năng lực kỹ sư
+Chương này giải thích cách một chương trình đào tạo xác định mục tiêu, chuẩn đầu ra và đánh giá chất lượng. Sinh viên hiểu vì sao mỗi học phần không chỉ truyền đạt kiến thức mà còn góp phần hình thành năng lực nghề nghiệp sau khi tốt nghiệp.
+ABET và kiểm định
+ABET là tổ chức kiểm định các chương trình đào tạo trong những lĩnh vực kỹ thuật, công nghệ và khoa học ứng dụng. Kiểm định xem xét nhiều khía cạnh như sinh viên, mục tiêu chương trình, chuẩn đầu ra, cải tiến liên tục, chương trình học, giảng viên, cơ sở vật chất và hỗ trợ của cơ sở đào tạo. Cần phân biệt việc kiểm định một chương trình cụ thể với việc kiểm định toàn bộ trường đại học.
+PEO, PLO, PI và CLO
+PEO mô tả những gì người học kỳ vọng đạt được sau một khoảng thời gian làm việc sau tốt nghiệp. PLO mô tả năng lực sinh viên cần có khi hoàn thành chương trình. PI là chỉ số cụ thể dùng để đo mức độ đạt một phần của PLO. CLO là chuẩn đầu ra của từng học phần. Có thể hình dung mối liên hệ theo hướng: hoạt động học tập và bài tập giúp đạt CLO; CLO đóng góp vào PI; các PI cung cấp bằng chứng cho PLO.
+Cấu trúc đào tạo và năng lực tương lai
+Chương trình 4 năm thường đi từ kiến thức đại cương, cơ sở ngành đến các học phần chuyên sâu, thực tập và đồ án. Giáo trình nhấn mạnh năm trụ cột năng lực: phát triển phần mềm tích hợp AI; AI và khoa học dữ liệu; an ninh mạng; điện toán đám mây và DevOps; tư duy sản phẩm và kỹ năng. AI-First không có nghĩa giao toàn bộ việc cho AI, mà là biết dùng công cụ có mục đích và kiểm chứng kết quả.
+Liên hệ thực tế: Khi lập kế hoạch môn học, hãy nhìn vào học phần tiên quyết và năng lực mà học phần rèn luyện. Ví dụ, một dự án game cần tư duy thuật toán, lập trình, thiết kế tương tác, kiểm thử và phối hợp nhóm; các năng lực này được tích lũy qua nhiều học phần chứ không đến từ một môn riêng lẻ.
+Bài thực hành: Tra chương trình đào tạo đúng khóa; lập sơ đồ 8 học kỳ; đánh dấu học phần tiên quyết; chọn ba học phần và thử lập bảng CLO → PI → PLO dựa trên đề cương học phần chính thức.
+Câu hỏi tự ôn:
+1. ABET kiểm định trường hay chương trình đào tạo?
+2. Phân biệt PEO, PLO, PI và CLO.
+3. Vì sao học phần tiên quyết ảnh hưởng đến tiến độ học tập?
+4. Năm trụ cột năng lực kỹ sư trong kỷ nguyên AI gồm những hướng nào?
+Đáp án:
+Câu 1: ABET kiểm định từng chương trình đào tạo, không kiểm định toàn bộ trường đại học. Việc đánh giá xem xét chuẩn đầu ra, chương trình học, giảng viên, sinh viên, cơ sở vật chất và cải tiến liên tục cùng các tiêu chí liên quan.
+Câu 2: PEO là mục tiêu chương trình mà người tốt nghiệp hướng tới sau vài năm làm việc; PLO là năng lực người học cần đạt khi tốt nghiệp; PI là chỉ số cụ thể dùng để đo mức đạt PLO; CLO là chuẩn đầu ra của một học phần, đóng góp vào các PLO.
+Câu 3: Học phần tiên quyết cung cấp kiến thức và kỹ năng cần có trước khi học môn tiếp theo. Nếu chưa hoàn thành hoặc chưa nắm vững môn tiên quyết, sinh viên có thể không đăng ký được môn sau, phải học lại và làm chậm tiến độ.
+Câu 4: Các hướng năng lực gồm nền tảng chuyên môn và tư duy hệ thống; khả năng giải quyết vấn đề, thiết kế và phát triển giải pháp; sử dụng công cụ/công nghệ hiện đại, kể cả AI; giao tiếp và làm việc nhóm; đạo đức, trách nhiệm nghề nghiệp và khả năng học tập suốt đời.
+
+CHƯƠNG 03: Bản đồ nghề nghiệp Công nghệ Thông tin
+Chương này cung cấp bức tranh về các nhóm nghề, vai trò trong một dự án phần mềm và cách chuẩn bị hồ sơ năng lực từ năm nhất. Sinh viên chưa cần chọn nghề ngay, nhưng nên thử tìm hiểu nhiều lĩnh vực để nhận ra điểm mạnh và điều mình muốn theo đuổi.
+Nhóm lĩnh vực và vị trí công việc
+Các lĩnh vực được đề cập gồm phát triển phần mềm; mạng và an toàn thông tin; đa phương tiện; cùng những hướng khác như dữ liệu, AI, cơ sở dữ liệu, hệ thống thông tin và nghiên cứu. Trong một dự án, front-end xây dựng giao diện; back-end xử lý nghiệp vụ và API; full-stack kết hợp hai phía; tester kiểm tra chất lượng; BA làm rõ yêu cầu; DevOps hỗ trợ triển khai và vận hành.
+Quy trình làm việc Scrum
+Scrum chia quá trình phát triển thành các sprint ngắn. Sprint Planning giúp chọn việc và mục tiêu; Daily Scrum giúp nhóm đồng bộ công việc; Sprint Review trình bày kết quả; Sprint Retrospective nhìn lại cách làm để cải thiện. Ngoài viết mã, kỹ sư còn đọc yêu cầu, tạo pull request, review mã, viết kiểm thử và phối hợp với đồng đội.
+Cấp bậc và hồ sơ năng lực
+Con đường nghề nghiệp có thể đi từ Intern, Fresher, Junior, Middle, Senior đến Tech Lead hoặc Software Architect. Tên gọi khác nhau giữa công ty và năng lực thực tế quan trọng hơn số năm kinh nghiệm. GitHub là nơi lưu trữ và giới thiệu mã nguồn; README nên nêu mục đích dự án, cách cài đặt, cách chạy, chức năng và vai trò cá nhân. Khi đọc báo cáo lương cần xem năm khảo sát, mẫu khảo sát, trung vị và phạm vi vị trí.
+Liên hệ thực tế: Nhóm có thể phân vai theo sở thích: thành viên quan tâm game thử nghiệm cách xây dựng trò chơi; thành viên quan tâm AI nghiên cứu ứng dụng AI phù hợp; thành viên thích khám phá tìm hiểu nhiều vai trò. Dù theo hướng nào, mọi thành viên vẫn cần biết Git, đọc mã, kiểm thử và giải thích được phần việc của mình.
+Bài thực hành: Tạo tài khoản GitHub, viết README giới thiệu bản thân, đưa một bài tập hoặc dự án nhỏ lên kho mã; chọn một tin tuyển dụng và lập bảng kỹ năng đã có/cần học.
+Câu hỏi tự ôn:
+1. Nêu sự khác nhau giữa front-end, back-end, tester và BA.
+2. Bốn sự kiện chính trong Scrum có mục đích gì?
+3. Review mã giúp cải thiện chất lượng phần mềm như thế nào?
+4. Một README tốt của sinh viên nên có những thông tin nào?
+Đáp án:
+Câu 1: Front-end xây dựng phần giao diện người dùng; back-end xử lý nghiệp vụ, dữ liệu và giao tiếp với máy chủ; tester kiểm thử để tìm lỗi và đánh giá chất lượng; BA (Business Analyst) tìm hiểu nhu cầu, phân tích nghiệp vụ và chuyển chúng thành yêu cầu cho nhóm phát triển.
+Câu 2: Trong Scrum, Sprint Planning xác định mục tiêu và công việc của Sprint; Daily Scrum giúp nhóm đồng bộ và nhận diện trở ngại; Sprint Review trình bày kết quả để lấy phản hồi; Sprint Retrospective nhìn lại cách làm việc và đề xuất cải tiến.
+Câu 3: Review mã giúp phát hiện lỗi sớm, kiểm tra tính dễ đọc, khả năng bảo trì, bảo mật và sự phù hợp với quy ước chung. Thành viên cũng học được cách giải quyết vấn đề từ nhau và giảm rủi ro khi tích hợp mã.
+Câu 4: README nên giới thiệu dự án, mục đích và tính năng chính; hướng dẫn cài đặt/chạy; yêu cầu môi trường và thư viện; cách sử dụng; cấu trúc thư mục; thành viên/đóng góp; ảnh minh họa và thông tin giấy phép nếu có.
+
+CHƯƠNG 04: Kỹ năng học đại học và tư duy lập trình viên chuyên nghiệp
+Từ môi trường phổ thông sang đại học, người học cần chuyển sang tự quản lý thời gian, chủ động đọc tài liệu và chịu trách nhiệm với tiến độ của mình. Chương này kết hợp kỹ năng học thuật, giao tiếp nhóm, tư duy mã sạch và các nguyên tắc đạo đức nghề nghiệp.
+Tự học và quản lý thời gian
+Học theo tín chỉ yêu cầu sinh viên theo dõi kế hoạch học tập, điều kiện học phần, thời khóa biểu và hạn nộp. Một cách học hiệu quả là chia mục tiêu lớn thành việc nhỏ theo tuần, dành thời gian đọc trước tài liệu, luyện bài sau giờ học và tổng kết điều chưa hiểu. Khi đọc tài liệu kỹ thuật, cần ghi lại thuật ngữ, ví dụ, câu hỏi và lỗi thường gặp.
+Giao tiếp và cộng tác
+Email học thuật nên có tiêu đề rõ ràng, lời chào phù hợp, nội dung ngắn gọn, đủ bối cảnh và lời kết lịch sự. Làm việc nhóm cần thống nhất mục tiêu, đầu việc, người phụ trách, thời hạn và cách báo cáo tiến độ. Khi có bất đồng, nhóm nên trao đổi dựa trên yêu cầu và bằng chứng, không quy kết cá nhân.
+Mã sạch, thiết kế và trách nhiệm
+Mã sạch có tên biến/hàm dễ hiểu, hàm thực hiện một nhiệm vụ rõ ràng, cấu trúc nhất quán và tránh lặp không cần thiết. Nguyên lý trách nhiệm đơn nhất nhắc người viết tránh gom quá nhiều nhiệm vụ vào một thành phần. Cần bảo vệ dữ liệu cá nhân, tôn trọng bản quyền và giấy phép mã nguồn mở, đồng thời khai báo trung thực việc sử dụng AI.
+Liên hệ thực tế: Trong dự án nhóm, mã nguồn cần được chia thành phần dễ đọc, đặt tên thống nhất và có ghi chú ở đoạn xử lý khó hiểu. Mỗi chức năng nên được kiểm tra trước khi ghép vào nhánh chung. Khi dùng mã do AI gợi ý, thành viên phải giải thích được cách hoạt động và chịu trách nhiệm với mã đã đưa vào sản phẩm.
+Bài thực hành: Viết một email học thuật theo tình huống thật; lập thời gian biểu học một tuần; chọn một đoạn mã dài và tái cấu trúc tên biến/hàm để dễ đọc hơn.
+Câu hỏi tự ôn:
+1. Học theo tín chỉ đòi hỏi sinh viên tự chủ ở những việc nào?
+2. Một email học thuật cần có những thành phần gì?
+3. Mã sạch có ích gì khi làm việc nhóm?
+4. Vì sao phải tôn trọng bản quyền và bảo vệ dữ liệu cá nhân?
+Đáp án:
+Câu 1: Học theo tín chỉ yêu cầu sinh viên chủ động lập kế hoạch đăng ký môn, theo dõi điều kiện tiên quyết, thời khóa biểu và hạn nộp; tự đọc tài liệu, phân bổ thời gian, theo dõi kết quả và liên hệ cố vấn khi gặp khó khăn.
+Câu 2: Một email học thuật cần có tiêu đề rõ ràng, lời chào phù hợp, giới thiệu người gửi/lớp hoặc học phần, nội dung nêu vấn đề cụ thể và đủ bối cảnh, lời đề nghị lịch sự, lời cảm ơn và chữ ký.
+Câu 3: Mã sạch có tên biến/hàm dễ hiểu, cấu trúc nhất quán, ít lặp và mỗi hàm đảm nhiệm một việc rõ ràng. Nhờ vậy các thành viên đọc, kiểm thử, sửa lỗi và tích hợp phần việc của nhau thuận lợi hơn.
+Câu 4: Tôn trọng bản quyền để ghi nhận công sức tác giả và tuân thủ giấy phép; bảo vệ dữ liệu cá nhân để tránh lộ thông tin, mất tài khoản hoặc gây thiệt hại cho người khác. Khi dùng tài nguyên/mã nguồn cần kiểm tra quyền sử dụng và không chia sẻ dữ liệu nhạy cảm.
+
+CHƯƠNG 05: Trí tuệ nhân tạo tạo sinh và kỹ thuật viết prompt
+Chương này giới thiệu AI tạo sinh, mô hình ngôn ngữ lớn và cách giao nhiệm vụ cho AI bằng prompt. Trọng tâm không phải hỏi càng nhiều càng tốt, mà là diễn đạt yêu cầu đủ rõ để nhận kết quả có thể kiểm tra và sử dụng có trách nhiệm.
+AI tạo sinh và công cụ
+AI tạo sinh có thể tạo văn bản, mã nguồn, hình ảnh và nội dung đa phương tiện dựa trên yêu cầu đầu vào. Mô hình ngôn ngữ lớn dự đoán và tạo chuỗi ngôn ngữ theo ngữ cảnh, vì vậy câu trả lời có thể trôi chảy nhưng không đồng nghĩa luôn chính xác. Giáo trình đề cập các công cụ như ChatGPT, Gemini, Claude, Copilot và NotebookLM; chức năng và điều khoản của từng công cụ có thể thay đổi.
+Tài khoản, dữ liệu và bảo mật
+Khi sử dụng công cụ AI, cần đọc điều kiện sử dụng, thiết lập bảo mật tài khoản và cân nhắc loại dữ liệu được đưa vào. Không nhập mật khẩu, khóa API, thông tin cá nhân nhạy cảm, dữ liệu nội bộ hoặc mã nguồn chưa được phép chia sẻ. Với API, khóa truy cập cần được giữ ở phía máy chủ và quản lý bằng biến môi trường thay vì viết trực tiếp vào giao diện.
+Cấu trúc prompt 5 thành phần
+Một prompt tốt thường nêu vai trò, bối cảnh, nhiệm vụ, giới hạn và định dạng đầu ra. Nên cung cấp đủ dữ liệu liên quan, nói rõ người học đang ở trình độ nào và yêu cầu giải thích thuật ngữ khi cần. Câu hỏi phức tạp nên chia thành các bước nhỏ; sau câu trả lời đầu tiên có thể hỏi tiếp để làm rõ điểm chưa hiểu.
+Liên hệ thực tế: Ví dụ khi nhờ AI hỗ trợ bài tập lập trình, hãy nêu ngôn ngữ, đề bài, giới hạn dữ liệu, đoạn mã hiện có và thông báo lỗi. Yêu cầu AI giải thích nguyên nhân trước khi đề xuất sửa. Sau đó tự chạy chương trình với dữ liệu mẫu, biên và trường hợp không hợp lệ.
+Bài thực hành: Viết ba prompt cho ba mục đích: giải thích khái niệm, lập kế hoạch học và hỗ trợ sửa lỗi. So sánh kết quả của prompt chung chung với prompt có vai trò, bối cảnh, nhiệm vụ, giới hạn và định dạng.
+Câu hỏi tự ôn:
+1. AI tạo sinh khác công cụ tìm kiếm truyền thống ở điểm nào?
+2. Nêu năm thành phần của một prompt đầy đủ.
+3. Vì sao đầu ra AI có vẻ hợp lý nhưng vẫn có thể sai?
+4. Những loại dữ liệu nào không nên đưa vào prompt?
+Đáp án:
+Câu 1: AI tạo sinh tạo nội dung mới như văn bản, mã hoặc hình ảnh dựa trên yêu cầu và ngữ cảnh. Công cụ tìm kiếm truyền thống chủ yếu tìm, lập chỉ mục và dẫn người dùng đến các trang/nguồn đã có; cả hai đều cần đánh giá độ tin cậy của kết quả.
+Câu 2: Một prompt đầy đủ thường có năm thành phần: vai trò, bối cảnh, nhiệm vụ, giới hạn/yêu cầu và định dạng đầu ra. Nêu rõ trình độ người học và cung cấp dữ liệu liên quan cũng giúp câu trả lời sát nhu cầu hơn.
+Câu 3: Mô hình có thể tạo câu trả lời trôi chảy nhưng vẫn nhầm lẫn, suy diễn hoặc tạo thông tin không có thật do cách dự đoán ngôn ngữ. Vì vậy cần kiểm tra dữ kiện, phép tính, trích dẫn và mã nguồn bằng tài liệu đáng tin cậy hoặc thử nghiệm thực tế.
+Câu 4: Không đưa mật khẩu, mã xác thực, khóa API, dữ liệu cá nhân nhạy cảm, thông tin tài chính, dữ liệu nội bộ/chưa được phép công bố hoặc mã nguồn riêng tư vào prompt. Chỉ chia sẻ dữ liệu tối thiểu đã được phép sử dụng.
+
+CHƯƠNG 06: Đọc, tóm tắt và ghi nhớ tài liệu với AI
+AI có thể hỗ trợ chuyển tài liệu dài thành bản tóm tắt, bảng thuật ngữ, đề cương và câu hỏi ôn tập. Tuy nhiên, người học vẫn cần đọc nguồn gốc, kiểm tra nội dung và tự luyện truy hồi kiến thức để ghi nhớ lâu dài.
+Tóm tắt nhiều cấp độ
+Có thể yêu cầu tóm tắt một tài liệu theo nhiều mức: vài câu để nắm ý chính, một trang để hiểu cấu trúc hoặc bản chi tiết theo từng mục để ôn thi. Khi đưa tài liệu cho AI, cần xác định phạm vi và yêu cầu chỉ dựa trên tài liệu đó nếu mục tiêu là tóm tắt. Bản tóm tắt phải được đối chiếu với tiêu đề, số liệu, định nghĩa và kết luận trong nguồn.
+Thuật ngữ, đề cương và sơ đồ
+Bảng thuật ngữ nên có thuật ngữ tiếng Anh, cách dịch, định nghĩa ngắn và ví dụ sử dụng. Đề cương bài học cho thấy mối quan hệ giữa các chủ đề; sơ đồ khái niệm giúp nhìn ra quan hệ nguyên nhân, thành phần và phụ thuộc. Không nên học thuộc danh sách rời rạc mà cần giải thích được mối liên hệ giữa các khái niệm.
+Tự kiểm tra và tổ chức tài liệu
+Flashcard phù hợp để luyện nhớ thuật ngữ, định nghĩa và quy tắc. Ôn tập ngắt quãng giúp quay lại kiến thức sau những khoảng thời gian khác nhau. Có thể nhờ AI đóng vai người hỏi vấn đáp, nhưng nên tự trả lời trước khi xem gợi ý. Cuộc trò chuyện có ích cần được đặt tên, gom nhóm, lưu lại kết quả và bổ sung vào thư viện prompt cá nhân.
+Liên hệ thực tế: Với từng chương của môn học, hãy lưu bản tóm tắt, bảng thuật ngữ, năm câu hỏi tự kiểm tra và các điểm còn chưa hiểu. Khi gặp câu trả lời không khớp giáo trình, ưu tiên nội dung trong tài liệu gốc và ghi lại điểm cần hỏi giảng viên.
+Bài thực hành: Chọn một tài liệu kỹ thuật; tạo bản tóm tắt ngắn và chi tiết, bảng thuật ngữ, 10 flashcard và bộ câu hỏi tự kiểm tra. Đánh dấu thông tin nào AI diễn đạt chưa đúng hoặc bỏ sót.
+Câu hỏi tự ôn:
+1. Khi nào nên dùng tóm tắt ngắn và khi nào cần tóm tắt chi tiết?
+2. Vì sao phải kiểm tra bản tóm tắt với tài liệu gốc?
+3. Flashcard và ôn tập ngắt quãng hỗ trợ ghi nhớ như thế nào?
+4. Làm thế nào để quản lý hội thoại và tài liệu học tập có hệ thống?
+Đáp án:
+Câu 1: Dùng tóm tắt ngắn khi cần nắm nhanh chủ đề hoặc ôn lại ý chính; dùng tóm tắt chi tiết khi cần học sâu, theo dõi cấu trúc từng mục, định nghĩa, ví dụ và lập luận. Nên nêu rõ phạm vi và mục đích tóm tắt.
+Câu 2: AI có thể bỏ sót ý, nhầm số liệu, đổi nghĩa thuật ngữ hoặc thêm nội dung không có trong nguồn. Đối chiếu với tài liệu gốc giúp phát hiện sai lệch và bảo đảm bản tóm tắt phản ánh đúng nội dung cần học.
+Câu 3: Flashcard buộc người học tự nhớ câu trả lời trước khi lật xem, qua đó luyện truy hồi kiến thức. Ôn tập ngắt quãng phân bố các lần ôn theo thời gian, giúp củng cố trí nhớ thay vì chỉ đọc đi đọc lại trong một lần.
+Câu 4: Đặt tên hội thoại theo môn/chủ đề, gom tài liệu vào thư mục, lưu prompt và kết quả quan trọng, ghi nguồn và ngày cập nhật. Với mỗi chương có thể lưu bản tóm tắt, thuật ngữ, câu hỏi tự kiểm tra và những điểm còn chưa hiểu.
+
+CHƯƠNG 07: Dịch thuật chuyên ngành, viết báo cáo và kiểm chứng thông tin
+Chương này tập trung vào việc đọc tài liệu tiếng Anh, dịch thuật ngữ chuyên ngành, biên tập văn bản kỹ thuật và viết báo cáo. Một nội dung quan trọng là nhận biết ảo giác AI và kiểm chứng dữ kiện, số liệu, trích dẫn trước khi đưa vào bài nộp.
+Dịch tài liệu kỹ thuật
+Tài liệu CNTT thường có thuật ngữ tiếng Anh cần dịch nhất quán. Quy trình bốn bước gồm xác định ngữ cảnh, dịch bản nháp, kiểm tra thuật ngữ/ngữ pháp và đối chiếu với tài liệu gốc. Có thể giữ thuật ngữ tiếng Anh trong ngoặc ở lần xuất hiện đầu tiên để người đọc dễ tra cứu. Dịch ngược một số câu quan trọng giúp phát hiện trường hợp bản dịch làm thay đổi ý.
+Biên tập và viết báo cáo
+AI có thể góp ý lỗi chính tả, ngữ pháp, độ mạch lạc và cấu trúc, nhưng người viết cần giữ quyền tác giả và tự quyết định từng thay đổi. Báo cáo kỹ thuật thường có đặt vấn đề, tổng quan, phân tích/thiết kế, cài đặt/thực nghiệm và đánh giá. Cần theo đúng mẫu, cách đánh số hình/bảng, trích dẫn và quy định trình bày của Khoa.
+Ảo giác, kiểm chứng và liêm chính
+Ảo giác AI là trường hợp hệ thống tạo thông tin không có căn cứ, ví dụ bịa tên bài báo, DOI, số liệu hoặc chức năng thư viện. Quy trình kiểm chứng gồm xác định tuyên bố cần kiểm tra, tìm nguồn gốc đáng tin cậy, đối chiếu độc lập và ghi lại kết quả/nguồn. “AI nói vậy” không phải trích dẫn hợp lệ. Việc dùng AI phải được khai báo đúng với quá trình thực tế.
+Liên hệ thực tế: Trong báo cáo dự án, mọi số liệu, nguồn tham khảo, mô tả công nghệ và ảnh minh họa đều cần kiểm tra. Có thể nhờ AI sửa lỗi câu chữ, nhưng nên yêu cầu liệt kê từng thay đổi và chỉ chấp nhận khi không làm sai ý của nhóm.
+Bài thực hành: Dịch một đoạn tài liệu kỹ thuật khoảng 300 từ kèm bảng thuật ngữ; dùng AI góp ý một đoạn báo cáo; kiểm chứng ba nguồn tham khảo AI đề xuất và ghi rõ nguồn thật/không xác minh được.
+Câu hỏi tự ôn:
+1. Nêu quy trình bốn bước khi dịch tài liệu kỹ thuật.
+2. Ảo giác AI là gì? Cho ví dụ về nguồn tham khảo bị bịa.
+3. Trình bày các bước kiểm chứng một thông tin do AI cung cấp.
+4. Khai báo sử dụng AI trong báo cáo cần thể hiện điều gì?
+Đáp án:
+Câu 1: Quy trình bốn bước: xác định mục đích và người đọc; dịch bản nháp, giữ nhất quán thuật ngữ; đối chiếu thuật ngữ/câu văn với tài liệu chuyên ngành và ngữ cảnh; biên tập lại bản dịch, kiểm tra số liệu, đơn vị, ký hiệu và định dạng.
+Câu 2: Ảo giác AI là khi hệ thống tạo thông tin nghe có vẻ hợp lý nhưng không đúng hoặc không có căn cứ. Ví dụ, AI có thể tự tạo tên bài báo, tác giả, năm xuất bản hoặc đường dẫn tham khảo không tồn tại; cần mở và xác minh nguồn trước khi trích dẫn.
+Câu 3: Cần truy về nguồn gốc; kiểm tra tác giả, đơn vị xuất bản và ngày; đối chiếu với nguồn độc lập đáng tin cậy; kiểm tra số liệu, trích dẫn và ngữ cảnh; thử nghiệm nếu là mã/lệnh; ghi lại nguồn và điểm chưa chắc chắn.
+Câu 4: Cần nêu rõ công cụ AI đã dùng, mục đích sử dụng, phần việc AI hỗ trợ và mức độ chỉnh sửa/kiểm chứng của người học. Khi được yêu cầu, đính kèm prompt chính hoặc nhật ký sử dụng; người nộp vẫn chịu trách nhiệm về nội dung.
+
+CHƯƠNG 08: Prompt nâng cao và AI hỗ trợ lập trình
+Chương này chuyển từ việc hỏi AI cơ bản sang giao nhiệm vụ có cấu trúc, dùng ví dụ mẫu và khai thác AI trong quá trình phát triển phần mềm. Người học cần duy trì kiểm soát: đọc hiểu mã, chạy thử, đánh giá rủi ro và không giao quyền quyết định kỹ thuật hoàn toàn cho công cụ.
+Kỹ thuật prompt nâng cao
+Có thể yêu cầu AI đóng vai một chuyên gia hoặc người phỏng vấn để định hướng góc nhìn. Few-shot là cung cấp ví dụ mẫu để AI bắt chước cấu trúc hoặc định dạng mong muốn. Yêu cầu trình bày cách giải theo từng bước giúp người học kiểm tra quy trình, nhưng không nên xem mọi lập luận AI đưa ra là bằng chứng đúng. Có thể kết hợp nhiều kỹ thuật, đồng thời giới hạn phạm vi và định dạng kết quả.
+AI hỗ trợ lập trình có kiểm soát
+Vibe coding là cách phát triển nhanh dựa trên mô tả bằng ngôn ngữ tự nhiên; cần kiểm soát bằng cách hiểu yêu cầu, chia nhỏ chức năng, đọc mã, chạy thử nhiều trường hợp và rà soát bảo mật. AI có thể giúp giải thích lỗi, định vị dòng gây lỗi, giải thích mã, gợi ý tái cấu trúc, ước lượng độ phức tạp và đề xuất test case. GitHub Copilot tích hợp gợi ý trong môi trường lập trình; các nền tảng hướng tác tử có thể thực hiện nhiều bước hơn nên càng cần giám sát.
+Trực quan hóa và thư viện prompt
+Công cụ tạo sinh đa phương tiện có thể hỗ trợ sơ đồ, slide, infographic và hình minh họa. Sản phẩm cần ghi nhãn khi có nội dung do AI tạo, kiểm chứng dữ liệu và tôn trọng bản quyền. Thư viện prompt cá nhân nên ghi mục đích, prompt, dữ liệu đầu vào, kết quả mong đợi, cách kiểm tra và ghi chú cải tiến để tái sử dụng.
+Liên hệ thực tế: Đối với website nhóm, AI có thể hỗ trợ tạo một thành phần giao diện hoặc gợi ý cách xử lý lỗi. Nhóm cần kiểm tra mã trên trình duyệt, thử thao tác thật, xem lỗi ở Console và xác nhận dữ liệu không bị lộ. Không đưa khóa API, mật khẩu hay mã nguồn riêng tư vào prompt.
+Bài thực hành: Dùng ba dạng prompt khác nhau cho cùng một bài tập; dùng AI phân tích lỗi một đoạn mã C++; tạo một sản phẩm trực quan, ghi rõ mục đích sử dụng và cách kiểm tra kết quả; lập thư viện prompt cá nhân nếu giảng viên yêu cầu.
+Câu hỏi tự ôn:
+1. Few-shot khác zero-shot như thế nào?
+2. Vibe coding có kiểm soát cần những bước giám sát nào?
+3. Vì sao nên yêu cầu AI giải thích dòng lỗi trước khi sửa mã?
+4. Những dữ liệu nào tuyệt đối không nên đưa vào công cụ AI lập trình?
+Đáp án:
+Câu 1: Zero-shot là yêu cầu AI thực hiện nhiệm vụ mà không đưa ví dụ mẫu; few-shot cung cấp một vài ví dụ đầu vào–đầu ra để AI bắt chước định dạng hoặc cách xử lý mong muốn.
+Câu 2: Cần xác định yêu cầu và phạm vi trước; yêu cầu AI giải thích kế hoạch/thay đổi; xem xét từng phần mã; chạy kiểm thử với dữ liệu thường, biên và không hợp lệ; đọc diff, kiểm tra bảo mật và chỉ chấp nhận phần mã mình hiểu.
+Câu 3: Đọc và hiểu dòng lỗi giúp xác định nguyên nhân thay vì sửa theo phỏng đoán. Khi biết lỗi xuất hiện ở đâu và vì sao, người học có thể đánh giá đề xuất của AI, tránh sửa sai hoặc tạo thêm lỗi mới.
+Câu 4: Không đưa mật khẩu, token, khóa API, thông tin đăng nhập, dữ liệu cá nhân nhạy cảm, dữ liệu khách hàng/nội bộ hoặc mã nguồn độc quyền chưa được phép chia sẻ. Dùng dữ liệu giả lập/đã ẩn danh khi cần minh họa.
+
+CHƯƠNG 09: Lộ trình học tập 4 năm và báo cáo đồ án
+Chương cuối kết nối toàn bộ học phần thành hai sản phẩm: kế hoạch phát triển cá nhân 4 năm (PLP) và đồ án nhóm. Đây là giai đoạn sinh viên thể hiện khả năng tổng hợp kiến thức, tổ chức công việc, xây dựng sản phẩm, báo cáo và trả lời phản biện.
+PLP cá nhân và mục tiêu đo được
+Mục tiêu tốt cần cụ thể, đo được, có thời hạn và phù hợp nguồn lực. PLP nên mô tả định hướng nghề nghiệp, năng lực hiện có, khoảng cách cần bù đắp, hoạt động học tập từng năm, sản phẩm minh chứng và cách đánh giá kết quả. Kế hoạch cần gắn với chuẩn đầu ra PLO, cập nhật theo năng lực và điều kiện thực tế, rồi rà soát vào cuối mỗi học kỳ. Chứng chỉ có thể bổ sung minh chứng nhưng không thay thế dự án và kỹ năng thực hành.
+Thuyết trình và phản biện
+Bài thuyết trình đồ án 10–15 phút nên đi từ vấn đề, mục tiêu, giải pháp, kiến trúc/chức năng, demo, kết quả, hạn chế đến hướng phát triển và phân công. Khi phản biện, cần lắng nghe hết câu hỏi, trả lời đúng trọng tâm, dùng bằng chứng từ sản phẩm và trung thực về phần chưa hoàn thành. Mỗi thành viên nên hiểu mục tiêu, quy trình và các chức năng chính để có thể trao đổi về đồ án.
+Hồ sơ và tiêu chí đồ án
+Hồ sơ nhóm thường gồm báo cáo, slide, PLP cá nhân, sản phẩm và minh chứng. Cần thể hiện rõ cách sử dụng AI, prompt tiêu biểu, cách kiểm chứng và vai trò người thực hiện. Tiêu chí đánh giá trong giáo trình gồm sản phẩm và AI, báo cáo, thuyết trình và làm việc nhóm; nhóm cần đọc đúng rubric chính thức đang áp dụng cho lớp để hoàn thiện hồ sơ.
+Liên hệ thực tế: Với nhóm 9, trang web cần cho thấy đủ nội dung học phần, năm bản PLP riêng, thông tin thành viên, sản phẩm mạng xã hội mini, hồ sơ báo cáo và tài liệu xác nhận đóng góp thực tế. Các trạng thái tiến độ trên website phải phản ánh công việc đã kiểm tra, không đặt “hoàn thành” chỉ để làm đẹp hồ sơ.
+Bài thực hành: Hoàn thiện PLP 4 năm; chuẩn bị slide 10–12 trang; mỗi thành viên soạn câu hỏi phản biện; kiểm tra lại báo cáo, liên kết demo, mã nguồn và hồ sơ xác nhận đóng góp theo rubric.
+Câu hỏi tự ôn:
+1. PLP nên có những trường thông tin nào để theo dõi được tiến bộ?
+2. Vì sao cần gắn mục tiêu từng năm với PLO?
+3. Bố cục thuyết trình đồ án 10–15 phút nên gồm những phần nào?
+4. Làm thế nào để trình bày trung thực giới hạn của sản phẩm và việc sử dụng AI?
+Đáp án:
+Câu 1: PLP nên ghi mục tiêu theo từng năm; nội dung học tập; kỹ năng và chứng chỉ dự kiến; hoạt động/dự án; mốc thời gian; kết quả hoặc minh chứng; mức độ hoàn thành và nội dung cần điều chỉnh. Khung trong Chương 9 nhấn mạnh các cột học tập, kỹ năng & chứng chỉ, hoạt động & dự án và liên hệ PLO.
+Câu 2: Gắn mục tiêu từng năm với PLO giúp sinh viên biết hoạt động học tập đang phát triển năng lực đầu ra nào, tránh đặt mục tiêu rời rạc. Nhờ đó có thể theo dõi tiến bộ và điều chỉnh kế hoạch dựa trên năng lực cần đạt khi tốt nghiệp.
+Câu 3: Theo Chương 9, bài thuyết trình 10–15 phút gồm: mở đầu khoảng 1 phút (đề tài, thành viên, vấn đề); giải pháp 3–4 phút (ý tưởng, công nghệ, ứng dụng AI); demo 3–5 phút; kết quả và bài học khoảng 2 phút; phân công và kết luận khoảng 1 phút.
+Câu 4: Cần nêu rõ chức năng đã hoàn thành, chức năng còn thiếu, lỗi/giới hạn đã biết và hướng phát triển; không trình bày tính năng chưa chạy như đã hoàn tất. Khai báo công cụ AI, mục đích sử dụng và phần đã kiểm chứng; mọi thành viên cần hiểu và chịu trách nhiệm về sản phẩm.
+
+PLP cá nhân: Trần Thế Hoài Nam
+MSSV: 126002724; Lớp: 26CT113
+Tìm hiểu về trí tuệ nhân tạo (AI), thích khám phá công nghệ mới và tham gia các cuộc thi học thuật/công nghệ.
+Trí tuệ nhân tạo và khoa học dữ liệu
+Lộ trình lấy AI làm hướng khám phá chính, nhưng đi từ nền tảng lập trình, toán và dữ liệu. Mỗi năm đều có một sản phẩm nhỏ hoặc hoạt động học thuật để kiểm tra kiến thức, thay vì chỉ học lý thuyết về AI.
+Năm 1 · Xây nền và làm quen AI
+Tập trung Python/C++, tư duy thuật toán, toán cơ sở và tiếng Anh chuyên ngành. Song song, tìm hiểu AI/ML ở mức nhập môn, học cách đặt câu hỏi và kiểm tra câu trả lời do AI tạo ra.
+Năng lực hướng tới: CLO1, CLO2, CLO4
+Sản phẩm/hoạt động: xây dựng bản thử nghiệm Trợ lý AI cho học phần, thử trả lời theo bộ câu hỏi và tài liệu được cung cấp; tham gia câu lạc bộ, seminar hay cuộc thi dành cho sinh viên năm nhất nếu phù hợp.
+Năm 2 · Dữ liệu và thuật toán
+Học cấu trúc dữ liệu, xác suất – thống kê, cơ sở dữ liệu và xử lý dữ liệu bằng Python. Thực hành làm sạch dữ liệu, trực quan hóa và thử một mô hình học máy cơ bản; ghi rõ dữ liệu đầu vào và cách đánh giá kết quả.
+Năng lực hướng tới: PLO1, PLO2, PLO3
+Sản phẩm/hoạt động: tổ chức dữ liệu học phần thành các nhóm chủ đề, thử cơ chế tìm kiếm đoạn tài liệu liên quan cho Trợ lý AI; hoàn thành dự án phân tích dữ liệu có README và tham gia hoạt động học thuật phù hợp.
+Năm 3 · AI ứng dụng và thi đấu
+Chọn nhánh phù hợp như học máy, học sâu hoặc xử lý ngôn ngữ tự nhiên. Học cách xây API, tổ chức thí nghiệm, đánh giá mô hình, bảo vệ dữ liệu và trình bày kết quả một cách có căn cứ.
+Năng lực hướng tới: PLO1, PLO2, PLO3, PLO5
+Sản phẩm/hoạt động: phát triển Trợ lý AI có khả năng truy xuất tài liệu, trả lời có căn cứ và kiểm thử theo bộ câu hỏi; tham gia cuộc thi AI/hackathon hoặc nghiên cứu sinh viên; tìm cơ hội thực tập liên quan dữ liệu hay AI.
+Năm 4 · Đồ án AI và hồ sơ nghề nghiệp
+Thực hiện đồ án theo hướng AI đã chọn; xác định bài toán, dữ liệu, phương pháp đánh giá, giới hạn và hướng cải tiến. Hoàn thiện kỹ năng viết báo cáo, thuyết trình và chuẩn bị hồ sơ ứng tuyển.
+Năng lực hướng tới: PLO1–PLO5
+Đầu ra: một sản phẩm AI có thể trình diễn, mã nguồn và tài liệu rõ ràng, bộ dữ liệu tri thức có nguồn, kết quả kiểm thử/đánh giá; tổng hợp thành portfolio và kinh nghiệm từ các cuộc thi đã tham gia.
+
+PLP cá nhân: Lương Hoàng Thắng
+MSSV: 126002662; Lớp: 26CT113
+Thích phát triển game, thiết kế cách chơi và tham gia các cuộc thi.
+Phát triển trò chơi (Game Development)
+Lộ trình ưu tiên game development. Các cuộc thi và game jam được đưa vào từng giai đoạn như cơ hội luyện làm sản phẩm theo thời hạn, nhận phản hồi và phối hợp nhóm.
+Năm 1 · Nền tảng và game 3D đầu tiên
+Học chắc biến, điều kiện, vòng lặp, hàm, mảng, tư duy thuật toán và tiếng Anh. Tìm hiểu cấu trúc một trò chơi: vòng lặp game, điều khiển, điểm số, trạng thái thắng/thua.
+Năng lực hướng tới: CLO1, CLO2, CLO4
+Sản phẩm/hoạt động: xây dựng prototype game 3D “Hành Trình 3D: Thám Hiểm Đảo Mây” với điều khiển nhân vật, camera, vật thể tương tác và mục tiêu màn chơi; tham gia câu lạc bộ/hoạt động học thuật và thử sức ở cuộc thi lập trình cơ bản nếu có.
+Năm 2 · Game engine và gameplay
+Học OOP, cấu trúc dữ liệu, toán ứng dụng; làm quen Unity hoặc Godot. Thực hành tạo cảnh, nhân vật, va chạm, UI, âm thanh, quản lý màn chơi và lưu điểm.
+Năng lực hướng tới: PLO1, PLO2, PLO3
+Sản phẩm/hoạt động: hoàn thiện một game có nhiều màn hoặc cấp độ, có hướng dẫn chơi; tham gia game jam hoặc cuộc thi làm game quy mô sinh viên để học cách chia nhỏ công việc.
+Năm 3 · Dự án nhóm và cuộc thi
+Tìm hiểu kiến trúc game, tối ưu hiệu năng, kiểm thử, thiết kế trải nghiệm người chơi và quản lý mã nguồn. Luyện quy trình lên ý tưởng, tạo prototype, nhận góp ý rồi cải tiến.
+Năng lực hướng tới: PLO1, PLO2, PLO3, PLO5
+Sản phẩm/hoạt động: tham gia game jam/hackathon/cuộc thi phù hợp; xây dựng game nhóm có bản build, tài liệu, phân công rõ và phản hồi từ người chơi thử.
+Năm 4 · Đồ án game và portfolio
+Chọn phạm vi đồ án vừa sức nhưng có chiều sâu; hoàn thiện gameplay, giao diện, âm thanh, kiểm thử và tài liệu kỹ thuật. Chuẩn bị video demo, mã nguồn và phần mô tả đóng góp cá nhân.
+Năng lực hướng tới: PLO1–PLO5
+Đầu ra: một trò chơi hoàn chỉnh ở mức đồ án, có bản chạy thử và portfolio; tổng kết kinh nghiệm từ các cuộc thi để phục vụ ứng tuyển vị trí liên quan game.
+
+PLP cá nhân: Vũ Văn Đức
+MSSV: 126003094; Lớp: 26CT113
+Thích làm game, khám phá ý tưởng mới và thử nghiệm những công nghệ thú vị.
+Phát triển game và trải nghiệm tương tác
+Lộ trình kết hợp sở thích làm game với tinh thần khám phá. Đức sẽ thử nhiều cơ chế và công cụ khác nhau, ghi lại điều học được, sau đó chọn kỹ thuật phù hợp để phát triển một sản phẩm có chiều sâu.
+Năm 1 · Học nền qua thử nghiệm
+Học lập trình căn bản, thuật toán, toán và tiếng Anh. Mỗi chủ đề lập trình được gắn với một thử nghiệm nhỏ như di chuyển nhân vật, tính điểm hoặc xử lý va chạm đơn giản.
+Năng lực hướng tới: CLO1, CLO2, CLO4
+Sản phẩm/hoạt động: hoàn thiện một màn chơi 3D thử nghiệm; lưu bản mô tả thiết kế, ảnh/video chạy thử và lỗi đã khắc phục.
+Năm 2 · Khám phá công cụ và kỹ thuật game
+Học OOP, cấu trúc dữ liệu, toán ứng dụng và đồ họa máy tính nhập môn. Thử Unity/Godot, tìm hiểu vật lý, animation, UI, thiết kế màn chơi và cách tổ chức tài nguyên.
+Năng lực hướng tới: PLO1, PLO2, PLO3
+Sản phẩm/hoạt động: làm một game có mục tiêu, luật chơi và nhiều màn; thử ít nhất hai cơ chế/gameplay khác nhau rồi so sánh trải nghiệm.
+Năm 3 · Công nghệ tương tác và cộng tác
+Khám phá các hướng mở rộng như AI cho hành vi nhân vật, tạo màn chơi, VR/AR hoặc hiệu ứng tương tác ở mức phù hợp. Học tối ưu, kiểm thử và phối hợp theo module trong nhóm.
+Năng lực hướng tới: PLO1, PLO2, PLO3, PLO5
+Sản phẩm/hoạt động: tham gia game jam/cuộc thi hoặc dự án trải nghiệm tương tác; lấy phản hồi người chơi và ghi lại các thay đổi sau thử nghiệm.
+Năm 4 · Hoàn thiện game tiêu biểu
+Chọn một ý tưởng đã thử nghiệm và phát triển thành đồ án có phạm vi rõ. Tập trung độ ổn định, trải nghiệm người dùng, kiểm thử, tài liệu và cách trình bày quyết định kỹ thuật.
+Năng lực hướng tới: PLO1–PLO5
+Đầu ra: một game hoặc sản phẩm tương tác hoàn chỉnh, có video demo, mã nguồn, tài liệu và portfolio thể hiện quá trình khám phá – thử – cải tiến.
+
+PLP cá nhân: Đặng Minh Hưng
+MSSV: 126002102; Lớp: 26CT113
+Thích khám phá, tìm hiểu kiến thức mới và trải nghiệm nhiều lĩnh vực khác nhau.
+Khám phá các lĩnh vực CNTT trước khi chọn chuyên sâu
+Lộ trình dành không gian cho việc khám phá có kế hoạch: thử từng mảng CNTT bằng bài tập nhỏ, ghi nhận mức độ hứng thú và khả năng, rồi mới chọn hướng chuyên sâu để tránh quyết định quá sớm.
+Năm 1 · Khám phá bức tranh CNTT
+Học lập trình căn bản, toán, tiếng Anh và kỹ năng học đại học. Tìm hiểu tổng quan phát triển phần mềm, mạng, dữ liệu, AI, an toàn thông tin và thiết kế số.
+Năng lực hướng tới: CLO1, CLO2, CLO4
+Sản phẩm/hoạt động: làm nhật ký khám phá ít nhất ba lĩnh vực; mỗi lĩnh vực chọn một bài thực hành nhỏ và ghi điều mình thích, điều còn khó.
+Năm 2 · Trải nghiệm và so sánh
+Học các môn cơ sở ngành; luân phiên thử dự án web, cơ sở dữ liệu, mạng hoặc xử lý dữ liệu. Tìm hiểu yêu cầu công việc, công cụ và kỹ năng của từng hướng.
+Năng lực hướng tới: PLO1, PLO2, PLO3
+Sản phẩm/hoạt động: hoàn thành ít nhất hai sản phẩm nhỏ ở hai mảng khác nhau; tham dự seminar, câu lạc bộ hoặc hoạt động trải nghiệm nghề nghiệp để có thêm góc nhìn.
+Năm 3 · Chọn hướng phù hợp
+Dựa trên trải nghiệm hai năm đầu, chọn một lĩnh vực ưu tiên và học sâu hơn. Tham gia dự án nhóm, hoạt động học thuật hoặc thực tập để kiểm tra xem lựa chọn có phù hợp thực tế không.
+Năng lực hướng tới: PLO1, PLO2, PLO3, PLO5
+Sản phẩm/hoạt động: xây dựng một sản phẩm có tài liệu và nhận góp ý; duy trì một nhánh khám phá phụ để tiếp tục cập nhật công nghệ mới.
+Năm 4 · Tập trung và hoàn thiện
+Hoàn thành đồ án theo hướng đã chọn; hệ thống hóa kiến thức, luyện trình bày giải pháp, chuẩn bị CV/portfolio và xác định kỹ năng cần học tiếp sau tốt nghiệp.
+Năng lực hướng tới: PLO1–PLO5
+Đầu ra: một sản phẩm tiêu biểu, portfolio có minh chứng; giải thích được vì sao đã chọn lĩnh vực đó sau quá trình khám phá.
+
+PLP cá nhân: Tô Thành Nhân
+MSSV: 126003186; Lớp: 26CT113
+Tạm định hướng: thích tìm hiểu công nghệ mới và thử xây dựng các sản phẩm ứng dụng thực tế; nội dung này có thể điều chỉnh khi Nhân xác nhận sở thích.
+Phát triển ứng dụng web và sản phẩm số
+Đây là lộ trình tạm thời theo hướng phát triển ứng dụng web vì có thể bắt đầu từ nền tảng, làm sản phẩm nhỏ sớm và mở rộng dần thành dự án nhóm. Nếu Nhân có sở thích khác, có thể đổi hướng mà vẫn giữ các kỹ năng nền đã tích lũy.
+Năm 1 · Nền tảng lập trình và khám phá sản phẩm
+Học Python/C++, tư duy thuật toán, toán, tiếng Anh và kỹ năng tự học. Làm quen HTML, CSS, JavaScript ở mức cơ bản để hiểu một trang web được tạo ra như thế nào.
+Năng lực hướng tới: CLO1, CLO2, CLO4
+Sản phẩm/hoạt động: tạo trang giới thiệu cá nhân hoặc trang thông tin nhóm; ghi lại quy trình từ lên ý tưởng, viết mã đến kiểm tra trên trình duyệt.
+Năm 2 · Phát triển web và dữ liệu
+Học OOP, cấu trúc dữ liệu, cơ sở dữ liệu và lập trình web. Thực hành giao diện, biểu mẫu, xử lý dữ liệu, API cơ bản và nguyên tắc bảo mật đầu vào.
+Năng lực hướng tới: PLO1, PLO2, PLO3
+Sản phẩm/hoạt động: xây dựng website có chức năng thực tế như quản lý công việc, đăng nhập mô phỏng hoặc danh sách dữ liệu; viết README hướng dẫn chạy.
+Năm 3 · Dự án ứng dụng hoàn chỉnh
+Mở rộng sang back-end, xác thực, kiểm thử, quản lý mã nguồn Git và triển khai thử nghiệm. Làm việc theo nhóm, nhận yêu cầu, chia nhiệm vụ và theo dõi lỗi trong quá trình phát triển.
+Năng lực hướng tới: PLO1, PLO2, PLO3, PLO5
+Sản phẩm/hoạt động: phát triển một ứng dụng web có front-end, back-end và cơ sở dữ liệu ở quy mô phù hợp; tham gia hoạt động học thuật hoặc cuộc thi sản phẩm nếu sắp xếp được thời gian.
+Năm 4 · Đồ án và portfolio ứng dụng
+Hoàn thiện đồ án web/ứng dụng theo nhu cầu cụ thể; kiểm tra chức năng, trải nghiệm, hiệu năng và an toàn cơ bản. Chuẩn bị báo cáo, tài liệu cài đặt, demo và CV.
+Năng lực hướng tới: PLO1–PLO5
+Đầu ra: một ứng dụng có thể trình diễn, mã nguồn và hướng dẫn sử dụng; portfolio nêu rõ phần việc Nhân thực hiện. Lộ trình này là phương án tạm để có kế hoạch cụ thể, không phải kết luận về sở thích cá nhân của Nhân.
+
+PHÂN CÔNG NHÓM SAU CẬP NHẬT
+Trần Thế Hoài Nam phụ trách Trợ lý AI: xây dựng và chuẩn bị kho tri thức từ website, giáo trình Nhập môn CNTT và PDF Chương 9; tổ chức các đoạn nội dung để backend truy xuất; phối hợp tích hợp API/backend và kiểm thử câu trả lời. Không mô tả việc triển khai thật nếu chưa có máy chủ/API hoạt động.
+Lương Hoàng Thắng phụ trách ý tưởng game 3D “Hành Trình 3D: Thám Hiểm Đảo Mây”. Các thành viên còn lại theo vai trò nêu tại trang Phân công nhóm; cần cập nhật theo đóng góp thực tế.
+Tầng Mây Social là prototype mạng xã hội học tập: tài khoản demo, hồ sơ cá nhân, bảng tin bài chữ/ảnh, thích, bình luận, chia sẻ, lưu bài, tìm kiếm, kết bạn, nhóm học tập, tin nhắn mô phỏng, thông báo, giao diện sáng/tối. Dữ liệu localStorage một trình duyệt; chưa có backend xác thực thật hoặc đồng bộ đa người dùng. Tài khoản demo minhanh@demo.vn / 123456.
+
+TẦNG MÂY SOCIAL – CHI TIẾT CHỨC NĂNG THEO WEBSITE VÀ MÃ NGUỒN
+Bản demo khởi tạo ba hồ sơ mẫu: Minh Anh (minhanh@demo.vn, giới thiệu sinh viên CNTT thích Python), Khánh Linh (khanhlinh@demo.vn, chia sẻ tài liệu học tập), Gia Bảo (giabao@demo.vn, quan tâm UI/UX). Giao diện có nội dung chào mừng, bài đăng mẫu về cộng đồng học tập và bài hỏi cách ghi nhớ thuật ngữ tiếng Anh chuyên ngành; ví dụ bình luận gợi ý flashcard và ôn tập cách quãng. Nhóm mẫu: Góc học tập LHU, Lập trình Python, Thiết kế Web. Cộng đồng gợi ý: Lập trình & Công nghệ, Góc học tập LHU, Game Dev Việt Nam.
+Các luồng thao tác: đăng nhập bằng tài khoản demo; tạo tài khoản demo; đăng bài văn bản hoặc ảnh; thích/bỏ thích; bình luận; xóa bài của tài khoản hiện tại; lưu/bỏ lưu; chia sẻ bài; tìm người dùng và nội dung bài; gửi lời mời kết nối; chấp nhận lời mời; tạo nhóm và tham gia/rời nhóm; gửi tin nhắn mô phỏng; xem thông báo; sửa phần giới thiệu trang cá nhân; chuyển giao diện sáng/tối. Dữ liệu được ghi vào localStorage với khóa tangmay-social-v1. Ảnh được đọc vào trình duyệt dạng data URL. Hệ thống không có máy chủ thật để xác thực, không có phân quyền server-side, đồng bộ nhiều thiết bị, kiểm duyệt hoặc vận hành tin nhắn thời gian thực.
+Cảnh báo kỹ thuật: đăng nhập và đăng ký chỉ phục vụ minh họa trong trình duyệt. Không nhập mật khẩu thật, thông tin cá nhân nhạy cảm hoặc dữ liệu thật. Để thành mạng xã hội thực tế cần backend, cơ sở dữ liệu, xác thực bảo mật, lưu ảnh, phân quyền, kiểm duyệt, chống spam và HTTPS.
